@@ -19,6 +19,8 @@ jobs:
       - run: npm ci
       # só o jogo, arquivos separados (sem o limite de tamanho do arquivo único)
       - run: npx vite build --config vite.itch.config.js
+      # app de estudos do concurso da GCM Angra, servido em /gcm-angra/
+      - run: cp -r gcm-angra dist-itch/gcm-angra
       # versão Godot (3D) no mesmo site, em /godot/
       - uses: actions/cache@v4
         continue-on-error: true

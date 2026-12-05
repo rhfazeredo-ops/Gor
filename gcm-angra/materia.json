@@ -1,0 +1,3129 @@
+{
+"disciplinas": [
+{
+"id": "pt",
+"nome": "Língua Portuguesa",
+"prova": "10 questões · peso 1",
+"cor": "#2f6fe4",
+"topicos": [
+{
+"id": "pt1",
+"t": "Compreensão e interpretação de textos",
+"r": [
+"Compreender = o que o texto DIZ (informação explícita). Interpretar = o que se CONCLUI a partir dele (inferência).",
+"Erros clássicos da banca: extrapolar (ir além do texto), reduzir (pegar só uma parte) e contradizer o texto.",
+"Desconfie de alternativas com palavras absolutas: sempre, nunca, todos, somente, exclusivamente.",
+"Ideia principal costuma estar no 1º parágrafo (tese) e é retomada na conclusão.",
+"Coesão = ligação gramatical (pronomes, conjunções, sinônimos que retomam termos). Coerência = lógica do sentido.",
+"Conectivos: adição (e, além disso), oposição (mas, porém, contudo, entretanto, no entanto), conclusão (logo, portanto, por isso), causa (porque, já que, visto que), concessão (embora, ainda que, mesmo que), condição (se, caso).",
+"Tática: leia primeiro as perguntas, depois o texto; volte ao trecho citado sempre."
+]
+},
+{
+"id": "pt2",
+"t": "Tipologia e gêneros textuais",
+"r": [
+"Tipos (estrutura): narrativo (fatos no tempo, personagens), descritivo (características, retrato), dissertativo-argumentativo (defende tese com argumentos), expositivo (informa sem opinar), injuntivo/instrucional (ordens, verbos no imperativo).",
+"Gêneros (uso social): notícia, reportagem, editorial, artigo de opinião, crônica, receita, manual, ofício, boletim de ocorrência, relatório.",
+"Editorial e artigo de opinião → argumentativos. Notícia → narrativo/expositivo, linguagem impessoal.",
+"Boletim de ocorrência/relatório policial: narrativo, objetivo, impessoal, ordem cronológica, sem juízo de valor.",
+"Um gênero pode misturar tipos; vale o predominante."
+]
+},
+{
+"id": "pt3",
+"t": "Ortografia e acentuação (Novo Acordo)",
+"r": [
+"Oxítonas acentuadas terminadas em a(s), e(s), o(s), em, ens: sofá, café, avó, também, parabéns.",
+"Paroxítonas acentuadas terminadas em l, n, r, x, ps, ã(s), ão(s), i(s), us, um, uns, ditongo: fácil, hífen, caráter, tórax, bíceps, órfã, órgão, júri, vírus, álbum.",
+"Proparoxítonas: TODAS são acentuadas (público, cédula, árvore, lâmpada).",
+"Novo Acordo: caiu o acento de ditongos abertos ÉI/ÓI em paroxítonas (ideia, heroico, assembleia), de OO/EE (voo, enjoo, creem, leem) e o trema (frequente, linguiça).",
+"Monossílabos tônicos acentuados em a, e, o: pá, pé, pó, nós, já.",
+"Porquês: POR QUE (pergunta / 'pelo qual'), POR QUÊ (fim de frase), PORQUE (explicação), PORQUÊ (substantivo, com artigo: o porquê).",
+"Mau x mal: mau é contrário de bom; mal é contrário de bem. Mas x mais: mas = porém; mais = quantidade.",
+"Grafias que caem: exceção, excesso, paralisar, análise, pesquisa, privilégio, beneficente, cidadão, rescindir, ascensão."
+]
+},
+{
+"id": "pt4",
+"t": "Classes de palavras",
+"r": [
+"10 classes: substantivo, adjetivo, artigo, numeral, pronome, verbo, advérbio (variáveis os 6 primeiros), preposição, conjunção, interjeição (invariáveis).",
+"Pronomes pessoais retos (eu, tu, ele...) são sujeito; oblíquos (me, te, o, a, lhe...) são complemento. Errado: 'para mim fazer' → certo: 'para eu fazer'.",
+"O/A substituem objeto direto; LHE substitui objeto indireto. Ex.: 'Entreguei-lhe o documento'.",
+"Pronomes demonstrativos: este (perto de quem fala / o que vou dizer), esse (perto de quem ouve / o que já foi dito), aquele (distante).",
+"Advérbio modifica verbo, adjetivo ou outro advérbio (muito, bem, ontem, aqui, não).",
+"Preposição liga termos (a, ante, até, com, contra, de, desde, em, entre, para, per, perante, por, sem, sob, sobre, trás).",
+"Conjunções coordenativas: aditivas, adversativas, alternativas, conclusivas, explicativas. Subordinativas: causais, concessivas, condicionais, conformativas, consecutivas, finais, temporais, comparativas, proporcionais."
+]
+},
+{
+"id": "pt5",
+"t": "Sintaxe: termos da oração e período",
+"r": [
+"Termos essenciais: sujeito e predicado. Tipos de sujeito: simples, composto, oculto (desinencial), indeterminado (verbo na 3ª plural sem referente ou VTI/VI + SE), oração sem sujeito (haver = existir, fenômenos da natureza, fazer/haver indicando tempo).",
+"Predicado verbal (verbo de ação), nominal (verbo de ligação + predicativo) e verbo-nominal.",
+"Complementos: objeto direto (sem preposição), objeto indireto (com preposição obrigatória), complemento nominal (completa nome).",
+"Adjunto adnominal x complemento nominal: o adjunto é agente/possuidor ('a resposta do aluno'); o complemento é paciente ('a resposta à carta').",
+"Aposto explica um termo (vem entre vírgulas); vocativo chama/interpela ('Guarda, aproxime-se').",
+"Período composto por coordenação (orações independentes) e subordinação (substantivas, adjetivas, adverbiais).",
+"Orações adjetivas: restritivas (sem vírgula, limitam) e explicativas (com vírgula, generalizam)."
+]
+},
+{
+"id": "pt6",
+"t": "Concordância verbal e nominal",
+"r": [
+"Regra geral: o verbo concorda com o sujeito em número e pessoa, mesmo se o sujeito vier depois: 'Chegaram os novos guardas'.",
+"HAVER no sentido de existir/acontecer ou indicando tempo é impessoal (fica no singular): 'Houve muitas ocorrências'; 'Há anos'. Locução: 'Deve haver problemas'.",
+"FAZER indicando tempo é impessoal: 'Faz dois meses'.",
+"Voz passiva sintética: 'Vendem-se casas' (verbo concorda). Sujeito indeterminado com VTI: 'Precisa-se de guardas' (singular).",
+"Expressões partitivas (a maioria de, parte de) + plural: verbo no singular ou plural.",
+"Concordância nominal: adjetivo concorda com o substantivo. Anexo, incluso, obrigado, mesmo, próprio, quite concordam. 'Menos' e 'alerta' são invariáveis.",
+"'É proibido entrada' (sem artigo, invariável) x 'É proibida a entrada' (com artigo, concorda). Mesma lógica para 'é necessário', 'é bom'.",
+"Meio: 'meio cansada' (advérbio, invariável) x 'meia porção' (numeral, concorda)."
+]
+},
+{
+"id": "pt7",
+"t": "Regência verbal e nominal",
+"r": [
+"Assistir (ver) é VTI com A: 'assistir ao jogo'. Assistir (ajudar) é VTD: 'assistir o ferido'.",
+"Visar (pretender) exige A: 'visa ao cargo'. Visar (mirar/vistar) é VTD.",
+"Aspirar (desejar) exige A: 'aspira ao cargo'. Aspirar (respirar) é VTD.",
+"Obedecer e desobedecer exigem A: 'obedecer às leis'.",
+"Preferir: 'Prefiro isto àquilo' (nunca 'prefiro mais... do que').",
+"Chegar e ir: preposição A ('chegou à delegacia', 'foi ao local'), não EM.",
+"Implicar (acarretar) é VTD: 'A falta implica punição'.",
+"Namorar é VTD: 'namorar alguém' (sem 'com').",
+"Regência nominal: apto a/para, favorável a, contrário a, residente em, situado em."
+]
+},
+{
+"id": "pt8",
+"t": "Crase",
+"r": [
+"Crase = fusão da preposição A + artigo A (ou pronome aquela/aquele/aquilo).",
+"Teste: troque por palavra masculina. Se virar AO, tem crase: 'Fui à praça' (fui ao parque).",
+"Não há crase: antes de masculino, verbo, pronomes pessoais e de tratamento (exceto senhora/senhorita/dona), artigo indefinido, entre palavras repetidas (cara a cara), antes de 'casa' e 'terra' sem especificação.",
+"Obrigatória: locuções femininas (às vezes, à noite, à medida que, à custa de), horas exatas (às 14h), 'à moda de' ('bife à milanesa').",
+"Facultativa: antes de pronome possessivo feminino ('à minha mãe'), nome de mulher, e depois de 'até' ('até à praça').",
+"Cidades: 'Vou a Angra' → 'volto de Angra' (sem crase). 'Vou à Bahia' → 'volto da Bahia' (com crase). Regra: volto DA, crase há; volto DE, crase pra quê?"
+]
+},
+{
+"id": "pt9",
+"t": "Pontuação",
+"r": [
+"Proibido vírgula entre sujeito e verbo e entre verbo e complemento (na ordem direta).",
+"Vírgula obrigatória: isolar vocativo, aposto explicativo, adjunto adverbial deslocado (longo), orações explicativas, conjunções intercaladas (porém, portanto, contudo) e separar itens de enumeração.",
+"Antes do 'e': em regra não se usa, mas usa-se quando os sujeitos são diferentes ou o 'e' tem valor adversativo.",
+"Ponto e vírgula separa itens de enumeração longa ou orações que já têm vírgulas.",
+"Dois-pontos anunciam explicação, enumeração ou citação.",
+"A mudança de vírgula pode mudar o sentido (oração adjetiva restritiva x explicativa)."
+]
+},
+{
+"id": "pt10",
+"t": "Semântica e figuras de linguagem",
+"r": [
+"Sinônimos (sentido parecido), antônimos (oposto), homônimos (mesma pronúncia/grafia, sentido diferente: cela/sela, concerto/conserto), parônimos (parecidos: comprimento/cumprimento, descrição/discrição, emergir/imergir, flagrante/fragrante, infligir/infringir, mandato/mandado, ratificar/retificar).",
+"Mandado = ordem judicial (mandado de prisão). Mandato = período de exercício (mandato do prefeito).",
+"Denotação: sentido literal. Conotação: sentido figurado.",
+"Metáfora (comparação implícita), comparação (com 'como'), metonímia (parte pelo todo, autor pela obra), hipérbole (exagero), eufemismo (suavização), ironia, antítese (ideias opostas), paradoxo (ideias contraditórias juntas), prosopopeia (dar vida a coisas), pleonasmo.",
+"Polissemia: uma palavra com vários sentidos conforme o contexto."
+]
+},
+{
+"id": "pt11",
+"t": "Redação oficial",
+"r": [
+"Base: Manual de Redação da Presidência da República (3ª ed., 2018).",
+"Atributos: clareza, precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização, uso da norma padrão.",
+"Desde 2018, aviso, ofício e memorando seguem um único formato: o 'padrão ofício'.",
+"Vossa Excelência: chefes de Poder, ministros, governadores, prefeitos, parlamentares, juízes. Vossa Senhoria: demais autoridades e particulares. Vossa Magnificência: reitores.",
+"Pronomes de tratamento levam verbo e pronomes na 3ª pessoa: 'Vossa Excelência sabe que seu pedido...'.",
+"Vossa (falando COM a pessoa) x Sua (falando DA pessoa): 'Sua Excelência, o Prefeito, chegou'.",
+"Fechos: 'Respeitosamente' para autoridade de hierarquia superior; 'Atenciosamente' para mesma hierarquia ou inferior.",
+"Abolidos: 'Digníssimo' (DD) e 'Ilustríssimo' (Ilmo.)."
+]
+}
+]
+},
+{
+"id": "red",
+"nome": "Redação (prova discursiva)",
+"prova": "20 a 30 linhas · 0 a 30 pontos · mínimo 15",
+"cor": "#7a4fd8",
+"topicos": [
+{
+"id": "red1",
+"t": "Estrutura do texto dissertativo-argumentativo",
+"r": [
+"Introdução (1 parágrafo): apresente o tema e a TESE (sua posição) em 3 a 4 linhas.",
+"Desenvolvimento (2 parágrafos): cada um com um argumento + fundamentação (dado, lei, exemplo, causa/consequência).",
+"Conclusão (1 parágrafo): retome a tese e proponha uma solução (quem faz, o que faz, como faz).",
+"Use conectivos entre parágrafos: 'Em primeiro lugar', 'Além disso', 'Por outro lado', 'Portanto', 'Dessa forma'.",
+"Escreva em 3ª pessoa, linguagem formal, sem gírias, sem 'eu acho'. Evite perguntas retóricas e clichês.",
+"Respeite o mínimo de 20 e o máximo de 30 linhas; texto fora do limite perde muito ou zera. Letra legível, sem rasuras.",
+"Critérios do edital: aspectos formais, textuais e técnicos (10 pontos cada)."
+]
+},
+{
+"id": "red2",
+"t": "Temas prováveis e repertório",
+"r": [
+"Segurança pública cidadã e papel das guardas municipais na prevenção.",
+"Violência urbana, juventude e prevenção; violência contra a mulher (Lei Maria da Penha, Patrulha Maria da Penha).",
+"Turismo, meio ambiente e patrimônio em Angra dos Reis (Ilha Grande, Mata Atlântica, centro histórico).",
+"Uso da tecnologia na segurança (câmeras, reconhecimento facial e privacidade/LGPD).",
+"Repertório útil: art. 144 da CF (segurança é dever do Estado, direito e responsabilidade de todos); Lei 13.022/2014; Lei 13.675/2018 (SUSP); dados do Atlas da Violência/Fórum Brasileiro de Segurança Pública.",
+"Treino: escreva 1 redação por semana e peça correção."
+]
+}
+]
+},
+{
+"id": "rl",
+"nome": "Raciocínio Lógico-Matemático",
+"prova": "5 questões · peso 1",
+"cor": "#d9482b",
+"topicos": [
+{
+"id": "rl1",
+"t": "Proposições e conectivos",
+"r": [
+"Proposição: frase declarativa que pode ser V ou F. NÃO são proposições: perguntas, ordens, exclamações, frases sem sentido completo, sentenças abertas (x + 2 = 5).",
+"Negação (~p): inverte o valor.",
+"Conjunção (p ∧ q, 'e'): só é V se ambas forem V.",
+"Disjunção (p ∨ q, 'ou'): só é F se ambas forem F.",
+"Disjunção exclusiva ('ou... ou'): V quando os valores são diferentes.",
+"Condicional (p → q, 'se... então'): só é F quando V → F (Vera Fischer é Falsa).",
+"Bicondicional (p ↔ q, 'se e somente se'): V quando os valores são iguais."
+]
+},
+{
+"id": "rl2",
+"t": "Tabela-verdade, tautologia e contradição",
+"r": [
+"Nº de linhas da tabela = 2ⁿ, onde n = nº de proposições simples. Ex.: 3 proposições → 8 linhas.",
+"Tautologia: sempre verdadeira (ex.: p ∨ ~p).",
+"Contradição: sempre falsa (ex.: p ∧ ~p).",
+"Contingência: às vezes V, às vezes F."
+]
+},
+{
+"id": "rl3",
+"t": "Equivalências e negações",
+"r": [
+"Negação de 'p e q' = '~p ou ~q' (De Morgan).",
+"Negação de 'p ou q' = '~p e ~q'.",
+"Negação de 'se p então q' = 'p e ~q' (mantém o primeiro, E, nega o segundo — MANÉ).",
+"Equivalências do condicional: p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q (NEYMAR: nega o primeiro, ou, mantém o segundo).",
+"Ex.: 'Se chove, então a rua molha' ≡ 'Se a rua não molha, então não chove' ≡ 'Não chove ou a rua molha'."
+]
+},
+{
+"id": "rl4",
+"t": "Quantificadores (todo, algum, nenhum)",
+"r": [
+"Negação de 'Todo A é B' = 'Algum A não é B' (ou 'Existe A que não é B').",
+"Negação de 'Algum A é B' = 'Nenhum A é B'.",
+"Negação de 'Nenhum A é B' = 'Algum A é B'.",
+"Use diagramas (círculos) para testar conclusões de silogismos: a conclusão só é válida se for verdadeira em TODOS os desenhos possíveis."
+]
+},
+{
+"id": "rl5",
+"t": "Sequências lógicas",
+"r": [
+"Procure: diferença constante (PA), razão constante (PG), diferenças que crescem (2, 3, 4...), alternância de duas sequências intercaladas, posições do alfabeto, quadrados (1, 4, 9, 16) e primos (2, 3, 5, 7, 11).",
+"PA: aₙ = a₁ + (n−1)·r. PG: aₙ = a₁ · qⁿ⁻¹.",
+"Sequências de figuras: observe rotação, quantidade e cor que se repetem em ciclo; divida a posição pedida pelo tamanho do ciclo e olhe o resto."
+]
+},
+{
+"id": "rl6",
+"t": "Análise combinatória",
+"r": [
+"Princípio fundamental da contagem: multiplica as possibilidades de cada etapa.",
+"Permutação: Pₙ = n! (arrumar todos). Anagramas de AMOR = 4! = 24.",
+"Arranjo (a ordem importa): A(n,p) = n!/(n−p)!. Ex.: escolher presidente e vice entre 5 = 5·4 = 20.",
+"Combinação (a ordem NÃO importa): C(n,p) = n!/[p!(n−p)!]. Ex.: escolher dupla entre 5 = 10.",
+"Dica: se trocar a ordem gera uma situação diferente → arranjo; se é a mesma → combinação."
+]
+},
+{
+"id": "rl7",
+"t": "Probabilidade",
+"r": [
+"P = casos favoráveis ÷ casos possíveis (entre 0 e 1).",
+"Probabilidade do evento complementar: P(não A) = 1 − P(A).",
+"Eventos independentes 'E' → multiplica. Eventos mutuamente exclusivos 'OU' → soma.",
+"Ex.: duas moedas, sair 2 caras = 1/2 · 1/2 = 1/4."
+]
+},
+{
+"id": "rl8",
+"t": "Razão, proporção e regra de três",
+"r": [
+"Razão = a/b. Proporção = igualdade de razões (produto dos meios = produto dos extremos).",
+"Regra de três simples direta: as grandezas sobem juntas (mais horas → mais peças).",
+"Inversa: uma sobe e a outra desce (mais guardas → menos dias). Inverte uma das frações.",
+"Composta: monte as setas grandeza por grandeza em relação à incógnita.",
+"Divisão proporcional: some as partes, divida o total e multiplique por cada parte."
+]
+},
+{
+"id": "rl9",
+"t": "Porcentagem e problemas aritméticos",
+"r": [
+"x% = x/100. 25% de 80 = 0,25 × 80 = 20.",
+"Aumento de x%: multiplica por (1 + x/100). Desconto de x%: multiplica por (1 − x/100).",
+"Aumentos sucessivos NÃO se somam: +10% e +10% = ×1,21 = 21%.",
+"Um aumento de 20% seguido de desconto de 20% resulta em perda de 4% (1,2 × 0,8 = 0,96).",
+"MMC (eventos que coincidem: escalas, rondas) e MDC (dividir em partes iguais máximas)."
+]
+}
+]
+},
+{
+"id": "adm",
+"nome": "Noções de Direito Administrativo",
+"prova": "Divide 20 questões com Constitucional · peso 1",
+"cor": "#0e8a6b",
+"topicos": [
+{
+"id": "adm1",
+"t": "Administração Pública: direta e indireta",
+"r": [
+"Administração direta: os entes (União, Estados, DF, Municípios) e seus órgãos (sem personalidade jurídica). Ex.: Secretaria de Segurança Pública, Guarda Municipal.",
+"Administração indireta: autarquias, fundações públicas, empresas públicas e sociedades de economia mista (têm personalidade jurídica própria).",
+"Autarquia é CRIADA por lei específica; empresa pública, sociedade de economia mista e fundação têm criação AUTORIZADA por lei (art. 37, XIX, CF).",
+"Desconcentração: distribuição interna entre ÓRGÃOS, com hierarquia. Descentralização: transfere para outra PESSOA (entidade), sem hierarquia, só controle (tutela/supervisão).",
+"Empresa pública: capital 100% público, qualquer forma societária. Sociedade de economia mista: maioria do capital votante público, sempre S.A."
+]
+},
+{
+"id": "adm2",
+"t": "Princípios da Administração Pública",
+"r": [
+"Art. 37 da CF — LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência (este incluído pela EC 19/98).",
+"Legalidade: o administrador só faz o que a lei permite (o particular pode tudo que a lei não proíbe).",
+"Impessoalidade: atuar visando o interesse público, sem favoritismo; proíbe promoção pessoal em publicidade oficial (art. 37, §1º).",
+"Moralidade: ética, probidade, boa-fé. Súmula Vinculante 13 proíbe nepotismo.",
+"Publicidade: transparência dos atos (exceto sigilo legal); é requisito de eficácia.",
+"Eficiência: melhores resultados com menores custos.",
+"Outros (implícitos/Lei 9.784/99): supremacia e indisponibilidade do interesse público, razoabilidade, proporcionalidade, motivação, autotutela, segurança jurídica, continuidade do serviço público."
+]
+},
+{
+"id": "adm3",
+"t": "Poderes administrativos e abuso de poder",
+"r": [
+"Vinculado (lei define tudo) x discricionário (margem de conveniência e oportunidade).",
+"Hierárquico: dar ordens, fiscalizar, rever, delegar e avocar atribuições dentro da mesma estrutura.",
+"Disciplinar: punir servidores e particulares com vínculo especial (ex.: contratados). Não alcança o particular comum (isso é poder de polícia).",
+"Regulamentar (normativo): editar decretos e regulamentos para fiel execução da lei (art. 84, IV, CF). Não pode inovar contra a lei.",
+"Abuso de poder = excesso de poder (age além da competência) ou desvio de poder/finalidade (age com fim diverso do interesse público)."
+]
+},
+{
+"id": "adm4",
+"t": "Poder de polícia",
+"r": [
+"Conceito (art. 78 do CTN): atividade que limita ou disciplina direito, interesse ou liberdade em razão do interesse público (segurança, higiene, ordem, costumes, tranquilidade).",
+"Atributos — DAC: Discricionariedade (em regra), Autoexecutoriedade (age sem ordem judicial) e Coercibilidade (imposição, até com força).",
+"Ciclo: ordem de polícia (lei), consentimento (licença/autorização), fiscalização e sanção.",
+"STF (Tema 532): é possível delegar consentimento, fiscalização e sanção a estatais de direito privado com capital majoritariamente público que prestem serviço público em regime não concorrencial; a ORDEM de polícia é indelegável.",
+"Polícia ADMINISTRATIVA: atua sobre bens, direitos e atividades, em regra preventiva, regida pelo Direito Administrativo — é a atuação típica da Guarda Municipal.",
+"Polícia JUDICIÁRIA: atua sobre pessoas, investiga crimes (Polícia Civil e Federal), regida pelo Processo Penal.",
+"Licença = ato vinculado e definitivo (ex.: construir). Autorização = ato discricionário e precário (ex.: porte de arma de particular)."
+]
+},
+{
+"id": "adm5",
+"t": "Atos administrativos",
+"r": [
+"Elementos (requisitos) — COFIFOMOB: Competência, Finalidade, Forma (sempre vinculados), Motivo e Objeto (podem ser discricionários = mérito administrativo).",
+"Atributos — PATI: Presunção de legitimidade/veracidade, Autoexecutoriedade, Tipicidade, Imperatividade.",
+"Anulação: ato ILEGAL; feita pela Administração (de ofício) ou pelo Judiciário; efeitos retroativos (ex tunc). Prazo de 5 anos para anular atos que beneficiem terceiro de boa-fé (art. 54, Lei 9.784/99).",
+"Revogação: ato LEGAL mas inconveniente/inoportuno; só a própria Administração; efeitos para frente (ex nunc).",
+"Súmula 473 do STF: a Administração pode anular seus atos ilegais e revogar os inconvenientes, respeitados os direitos adquiridos.",
+"Cassação: o beneficiário descumpriu condições. Caducidade: lei nova torna o ato incompatível. Contraposição: ato novo de efeitos opostos.",
+"Motivo é a razão de fato e de direito; motivação é a exposição escrita do motivo. Teoria dos motivos determinantes: motivo falso invalida o ato."
+]
+},
+{
+"id": "adm6",
+"t": "Agentes públicos",
+"r": [
+"Agentes políticos (prefeito, vereadores, secretários), agentes administrativos (servidores estatutários, empregados públicos celetistas, temporários do art. 37, IX), particulares em colaboração (mesários, jurados) e militares.",
+"Cargo efetivo exige concurso público de provas ou provas e títulos (art. 37, II). Cargos em comissão: livre nomeação e exoneração, só para direção, chefia e assessoramento.",
+"Validade do concurso: até 2 anos, prorrogável uma vez por igual período.",
+"Estabilidade: após 3 anos de efetivo exercício e avaliação especial de desempenho (art. 41). Estágio probatório também de 3 anos.",
+"O estável só perde o cargo por sentença judicial transitada em julgado, processo administrativo com ampla defesa, avaliação periódica de desempenho insuficiente ou excesso de despesa com pessoal.",
+"Acumulação de cargos é proibida, salvo exceções com compatibilidade de horários: dois de professor, um de professor + um técnico/científico, dois de profissional de saúde regulamentado."
+]
+},
+{
+"id": "adm7",
+"t": "Responsabilidade civil do Estado",
+"r": [
+"Art. 37, §6º, CF: pessoas jurídicas de direito público e de direito privado prestadoras de serviço público respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros.",
+"Responsabilidade OBJETIVA (independe de dolo ou culpa) — teoria do risco administrativo: basta conduta + dano + nexo causal.",
+"Excludentes: culpa exclusiva da vítima, caso fortuito/força maior e fato exclusivo de terceiro. Culpa concorrente atenua.",
+"Ação regressiva do Estado contra o agente só se houver DOLO ou CULPA (responsabilidade subjetiva do agente).",
+"Dupla garantia (STF, Tema 940): a vítima processa o Estado, não diretamente o agente.",
+"Por omissão, a regra é a responsabilidade subjetiva (falha do serviço), mas é objetiva quando o Estado tinha dever específico de proteção (ex.: preso sob custódia)."
+]
+},
+{
+"id": "adm8",
+"t": "Bens públicos",
+"r": [
+"Bens de uso comum do povo: ruas, praças, praias, rios (art. 99, I, Código Civil).",
+"Bens de uso especial: destinados a serviço público — prédios de repartições, escolas, a sede da Guarda.",
+"Bens dominicais (dominiais): patrimônio disponível, sem destinação pública — terrenos vazios do município.",
+"Características: inalienabilidade (relativa: dominicais podem ser alienados na forma da lei), impenhorabilidade, imprescritibilidade (NÃO podem ser usucapidos — arts. 183, §3º, e 191 da CF; Súmula 340 do STF) e não onerabilidade.",
+"Afetação: dar destinação pública a um bem. Desafetação: retirar a destinação (para poder alienar).",
+"A Guarda Municipal protege bens de uso comum, de uso especial e dominiais do Município (Lei 13.022/14, art. 4º, parágrafo único).",
+"Código Civil, arts. 98 a 103: bens públicos são os das pessoas jurídicas de direito público interno (98); uso comum e especial são inalienáveis enquanto conservarem essa qualificação (100); dominicais podem ser alienados, observadas as exigências da lei (101); bens públicos não estão sujeitos a usucapião (102); o uso comum pode ser gratuito ou retribuído (103)."
+]
+},
+{
+"id": "adm9",
+"t": "Improbidade administrativa (Lei 8.429/92)",
+"r": [
+"Reformada pela Lei 14.230/2021: TODO ato de improbidade exige DOLO (vontade livre e consciente). Não existe mais improbidade culposa.",
+"Art. 9º — Enriquecimento ilícito (ex.: receber propina). Art. 10 — Lesão ao erário (ex.: facilitar desvio de bens). Art. 11 — Violação de princípios (rol taxativo após a reforma; ex.: revelar segredo funcional, frustrar concurso).",
+"Sanções (art. 37, §4º, CF): perda da função pública, suspensão dos direitos políticos, indisponibilidade dos bens e ressarcimento ao erário — além de multa e proibição de contratar com o poder público.",
+"Suspensão dos direitos políticos: até 14 anos (art. 9º), até 12 anos (art. 10). No art. 11 não há suspensão de direitos políticos nem perda da função; há multa e proibição de contratar.",
+"Prescrição: 8 anos (art. 23).",
+"Quem propõe a ação: Ministério Público e a pessoa jurídica lesada (STF, ADIs 7042 e 7043).",
+"Improbidade é ilícito civil-administrativo, não crime; as esferas penal, civil e administrativa são independentes."
+]
+},
+{
+"id": "adm10",
+"t": "Servidores de Angra: Lei 412/1995 e Lei 2.872/2012, art. 22",
+"r": [
+"A Lei Municipal 412/1995 é o Regime Jurídico Único (Estatuto) dos servidores públicos de Angra dos Reis. O edital cobra os arts. 6º a 16.",
+"Esses artigos tratam do ingresso no serviço público municipal: requisitos para investidura, formas de provimento, concurso, nomeação, posse e exercício. Leia o texto original para decorar os prazos (o app não tem o texto da lei).",
+"Regra geral da CF que a lei municipal segue: cargo efetivo exige concurso (art. 37, II), validade até 2 anos prorrogável uma vez (art. 37, III) e estabilidade após 3 anos (art. 41).",
+"Lei 2.872/2012, art. 22: aplica aos guardas municipais o Regime Jurídico Único dos servidores de Angra (Lei 412/1995) — ou seja, o guarda é servidor ESTATUTÁRIO.",
+"Onde ler: portal de legislação da Prefeitura (angra.rj.gov.br/legislacao) e site da Câmara de Angra."
+]
+}
+]
+},
+{
+"id": "const",
+"nome": "Noções de Direito Constitucional",
+"prova": "Divide 20 questões com Administrativo · peso 1",
+"cor": "#b5651d",
+"topicos": [
+{
+"id": "const1",
+"t": "Princípios fundamentais (arts. 1º a 4º)",
+"r": [
+"Fundamentos (art. 1º) — SO-CI-DI-VA-PLU: Soberania, Cidadania, Dignidade da pessoa humana, Valores sociais do trabalho e da livre iniciativa, Pluralismo político.",
+"Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente (art. 1º, parágrafo único).",
+"Poderes (art. 2º): Legislativo, Executivo e Judiciário, independentes e harmônicos entre si.",
+"Objetivos (art. 3º) começam com verbos: CONSTRUIR sociedade livre, justa e solidária; GARANTIR o desenvolvimento nacional; ERRADICAR a pobreza e a marginalização e REDUZIR desigualdades; PROMOVER o bem de todos sem preconceitos.",
+"Princípios nas relações internacionais (art. 4º): independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não intervenção, igualdade entre Estados, defesa da paz, solução pacífica dos conflitos, repúdio ao terrorismo e ao racismo, cooperação, concessão de asilo político.",
+"República Federativa formada pela união indissolúvel de Estados, Municípios e DF."
+]
+},
+{
+"id": "const2",
+"t": "Direitos e garantias individuais (art. 5º)",
+"r": [
+"Ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei (II). Ninguém será submetido a tortura nem a tratamento desumano ou degradante (III).",
+"Casa é asilo inviolável (XI): sem consentimento do morador só se entra em flagrante delito, desastre, para prestar socorro ou, DURANTE O DIA, por determinação judicial.",
+"Reunião pacífica, sem armas, em locais abertos: independe de autorização, exige apenas aviso prévio à autoridade (XVI).",
+"Prisão (LXI): só em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária (salvo transgressão militar).",
+"Preso tem direito de ficar calado, assistência da família e advogado (LXIII) e de saber quem o prendeu (LXIV). Prisão comunicada imediatamente ao juiz e à família (LXII).",
+"Inafiançáveis e imprescritíveis: racismo (XLII) e ação de grupos armados contra a ordem constitucional (XLIV). Inafiançáveis e insuscetíveis de graça ou anistia: Tortura, Tráfico, Terrorismo e Hediondos (XLIII — 3T+H).",
+"Remédios: Habeas corpus (liberdade de locomoção), Habeas data (informações pessoais), Mandado de segurança (direito líquido e certo), Mandado de injunção (falta de norma regulamentadora), Ação popular (qualquer cidadão, anular ato lesivo ao patrimônio público, moralidade, meio ambiente).",
+"HC e HD são gratuitos. HC pode ser impetrado por qualquer pessoa, sem advogado.",
+"Tratados de direitos humanos aprovados em 2 turnos, por 3/5 em cada Casa, equivalem a emendas constitucionais (§3º)."
+]
+},
+{
+"id": "const3",
+"t": "Organização do Estado e do Município",
+"r": [
+"Entes federativos autônomos (art. 18): União, Estados, Distrito Federal e Municípios. Territórios não são entes (são autarquias da União).",
+"Município se rege por Lei Orgânica votada em 2 turnos, com interstício mínimo de 10 dias, aprovada por 2/3 dos membros da Câmara (art. 29).",
+"Competências do Município (art. 30): legislar sobre assuntos de interesse local, suplementar a legislação federal e estadual, instituir tributos municipais, organizar serviços públicos locais (inclusive transporte coletivo), promover o ordenamento territorial e proteger o patrimônio histórico-cultural local.",
+"Fiscalização do Município (art. 31): pela Câmara Municipal (controle externo, com auxílio do Tribunal de Contas) e pelo Executivo (controle interno). O parecer do Tribunal de Contas só deixa de prevalecer por decisão de 2/3 da Câmara.",
+"Executivo municipal: Prefeito (mandato de 4 anos, uma reeleição). Legislativo: Câmara de Vereadores."
+]
+},
+{
+"id": "const4",
+"t": "Administração Pública na Constituição (arts. 37 a 41)",
+"r": [
+"Cargos acessíveis a brasileiros e estrangeiros na forma da lei (art. 37, I).",
+"Reserva de vagas para pessoas com deficiência (VIII).",
+"Servidor público civil tem direito à livre associação sindical (VI) e o direito de greve nos termos de lei específica (VII). Ao militar, sindicalização e greve são proibidas.",
+"STF: policiais e demais servidores que atuam diretamente na segurança pública não podem fazer greve (Tema 541).",
+"Teto remuneratório: subsídio dos ministros do STF; no Município, subsídio do Prefeito (XI).",
+"Estabilidade após 3 anos (art. 41)."
+]
+},
+{
+"id": "const5",
+"t": "Segurança pública e Guardas Municipais (art. 144)",
+"r": [
+"Segurança pública: dever do Estado, direito e responsabilidade de todos, para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio.",
+"Órgãos do art. 144: Polícia Federal, Polícia Rodoviária Federal, Polícia Ferroviária Federal, Polícias Civis, Polícias Militares e Corpos de Bombeiros Militares, Polícias Penais (EC 104/2019).",
+"§8º: os Municípios PODERÃO constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei (criação facultativa).",
+"§10: segurança viária — atribuição dos órgãos de trânsito, inclusive municipais.",
+"STF (ADPF 995, 2023): as guardas municipais integram o Sistema de Segurança Pública.",
+"STF (RE 608.588, Tema 656, 2025): é constitucional o exercício, pelas guardas municipais, de ações de segurança urbana, inclusive policiamento ostensivo e comunitário, respeitadas as atribuições dos demais órgãos e vedadas atividades de polícia judiciária.",
+"Lei 13.675/2018 (SUSP): as guardas municipais são integrantes operacionais do Sistema Único de Segurança Pública."
+]
+},
+{
+"id": "const6",
+"t": "Meio ambiente e patrimônio cultural",
+"r": [
+"Art. 225: todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo, cabendo ao Poder Público e à coletividade defendê-lo e preservá-lo para as presentes e futuras gerações.",
+"§3º: condutas lesivas ao meio ambiente sujeitam pessoas físicas ou jurídicas a sanções penais e administrativas, além da obrigação de reparar os danos.",
+"§4º: a Mata Atlântica, a Serra do Mar e a Zona Costeira são patrimônio nacional — muito relevante em Angra dos Reis.",
+"Art. 216: patrimônio cultural brasileiro inclui bens materiais e imateriais (formas de expressão, modos de criar, conjuntos urbanos, sítios de valor histórico, paisagístico, ecológico).",
+"Proteção por inventários, registros, vigilância, tombamento e desapropriação (art. 216, §1º).",
+"Competência comum (art. 23) de União, Estados, DF e Municípios para proteger o meio ambiente e o patrimônio histórico e cultural."
+]
+},
+{
+"id": "const7",
+"t": "Competências da União e comuns (arts. 21, 22 e 23)",
+"r": [
+"Art. 21 — competência EXCLUSIVA da União (administrativa, indelegável): emitir moeda, manter o serviço postal, explorar serviços e instalações nucleares, organizar e manter a PF, a PRF e a PFF, e a polícia civil, a PM e o CBM do DF.",
+"Art. 22 — competência PRIVATIVA da União para LEGISLAR (pode delegar aos Estados por lei complementar): direito civil, comercial, PENAL, PROCESSUAL, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho (macete CAPACETE DE PM), além de TRÂNSITO e transporte (XI) e atividades NUCLEARES (XXVI).",
+"Por isso o Município NÃO cria crimes nem normas gerais de trânsito; ele só fiscaliza e organiza o trânsito local.",
+"Art. 23 — competência COMUM de União, Estados, DF e Municípios: proteger o patrimônio histórico, cultural e paisagístico, o meio ambiente, combater a poluição, preservar florestas, fauna e flora, cuidar da saúde e promover moradia e saneamento.",
+"Art. 24 — competência CONCORRENTE (União faz normas gerais; Estados suplementam). O Município suplementa no que couber (art. 30, II)."
+]
+},
+{
+"id": "const8",
+"t": "Setor nuclear (Usinas de Angra)",
+"r": [
+"Angra dos Reis abriga a Central Nuclear Almirante Álvaro Alberto (Angra 1, 2 e 3) — por isso o edital cobra o tema.",
+"CF, art. 21, XXIII: compete à União explorar os serviços e instalações nucleares e exercer o monopólio estatal sobre minérios nucleares. Toda atividade nuclear só é admitida para fins PACÍFICOS e mediante aprovação do Congresso Nacional. A responsabilidade civil por danos nucleares independe de culpa.",
+"CF, art. 22, XXVI: só a União legisla sobre atividades nucleares de qualquer natureza.",
+"CF, art. 177, V: monopólio da União sobre pesquisa, lavra, enriquecimento, reprocessamento, industrialização e comércio de minérios nucleares, exceto radioisótopos, que podem ser produzidos, vendidos e usados sob regime de permissão.",
+"CF, art. 225, §6º: usinas com reator nuclear devem ter sua localização definida em LEI FEDERAL, sem o que não poderão ser instaladas.",
+"Lei 4.118/1962: Política Nacional de Energia Nuclear; cria a CNEN (Comissão Nacional de Energia Nuclear).",
+"Lei 7.781/1989: altera a legislação da CNEN, redefinindo suas competências.",
+"Lei 10.308/2001: regras sobre depósitos de rejeitos radioativos (seleção de locais, construção, licenciamento, operação, fiscalização e responsabilidade civil).",
+"Lei 12.731/2012: institui o SIPRON — Sistema de Proteção ao Programa Nuclear Brasileiro (proteção e segurança das atividades e instalações nucleares, incluindo planos de emergência).",
+"Lei 14.222/2021: cria a ANSN — Autoridade Nacional de Segurança Nuclear, autarquia que regula e fiscaliza a segurança nuclear (função antes exercida pela CNEN).",
+"Lei 14.514/2022: trata da INB (Indústrias Nucleares do Brasil) e da pesquisa, lavra e comercialização de minérios nucleares, permitindo parcerias com a iniciativa privada.",
+"Dica: estude o OBJETO de cada lei (o que ela cria ou regula), não cada artigo."
+]
+},
+{
+"id": "const9",
+"t": "SUSP e Livro Azul das Guardas Municipais",
+"r": [
+"Lei 13.675/2018: institui o Sistema Único de Segurança Pública (SUSP) e a Política Nacional de Segurança Pública e Defesa Social (PNSPDS). Órgão central: Ministério da Justiça e Segurança Pública.",
+"As guardas municipais são integrantes operacionais do SUSP (art. 9º), ao lado de PF, PRF, polícias civis e militares, bombeiros, polícias penais, agentes de trânsito, entre outros.",
+"Diretrizes do SUSP incluem atuação integrada e cooperativa, planejamento estratégico, uso de dados (SINESP) e valorização dos profissionais.",
+"Livro Azul das Guardas Municipais (MJSP/SENASP, dezembro de 2019): publicação federal de referência sobre as guardas — histórico, base legal (CF art. 144 §8º, Lei 13.022/2014), papel na prevenção e diretrizes de atuação. Leia o documento no site do MJSP para conhecer o conteúdo, pois o app não tem o texto."
+]
+}
+]
+},
+{
+"id": "info",
+"nome": "Noções de Informática",
+"prova": "5 questões · peso 1",
+"cor": "#0f8fb3",
+"topicos": [
+{
+"id": "info1",
+"t": "Hardware e software",
+"r": [
+"Hardware = parte física; software = programas. CPU (processador) executa instruções.",
+"Memória RAM: principal, volátil (apaga sem energia). ROM: somente leitura, não volátil (guarda firmware/BIOS). Cache: muito rápida, entre CPU e RAM.",
+"Armazenamento (memória secundária, não volátil): HD (disco magnético), SSD (memória flash, mais rápido, sem partes móveis), pendrive.",
+"Periféricos de entrada (teclado, mouse, scanner, microfone), saída (monitor, impressora, caixa de som), entrada e saída (touchscreen, multifuncional, pendrive).",
+"Unidades: 1 byte = 8 bits; KB < MB < GB < TB.",
+"Software básico (sistema operacional), aplicativo (Word, navegador) e utilitário (antivírus, compactador).",
+"Licenças: software livre (pode usar, estudar, modificar, distribuir — ex.: Linux, LibreOffice), proprietário, freeware (grátis, código fechado), shareware (teste por tempo limitado)."
+]
+},
+{
+"id": "info2",
+"t": "Windows (10/11)",
+"r": [
+"Win + E: Explorador de Arquivos. Win + D: mostrar área de trabalho. Win + L: bloquear. Win + V: histórico da área de transferência.",
+"Ctrl + Shift + Esc: Gerenciador de Tarefas. Alt + Tab: alternar janelas. Alt + F4: fechar.",
+"Ctrl + C copiar, Ctrl + X recortar, Ctrl + V colar, Ctrl + Z desfazer, Ctrl + A selecionar tudo.",
+"F2: renomear. Delete: envia à Lixeira. Shift + Delete: exclui permanentemente (sem Lixeira).",
+"Arquivos de pendrive e de rede excluídos não vão para a Lixeira.",
+"Arrastar arquivo na mesma unidade = MOVE; para outra unidade = COPIA. Ctrl ao arrastar força copiar; Shift força mover.",
+"Extensões: .docx (Word), .xlsx (Excel), .pptx (PowerPoint), .pdf, .txt, .exe (executável), .zip (compactado)."
+]
+},
+{
+"id": "info3",
+"t": "Editor de textos (Word / Writer)",
+"r": [
+"Word em português: Ctrl + N negrito, Ctrl + I itálico, Ctrl + S sublinhado, Ctrl + B salvar, Ctrl + O novo, Ctrl + A abrir, Ctrl + P imprimir, Ctrl + L localizar, Ctrl + U substituir.",
+"Alinhamento no Word: Ctrl + Q esquerda, Ctrl + E centralizar, Ctrl + G direita, Ctrl + J justificar.",
+"No LibreOffice Writer: Ctrl + B negrito, Ctrl + I itálico, Ctrl + U sublinhado, Ctrl + S salvar.",
+"Quebra de página: Ctrl + Enter. Pincel de formatação copia a formatação de um trecho para outro.",
+"Cabeçalho e rodapé se repetem em todas as páginas; números de página ficam neles.",
+"Salvar como PDF é nativo no Word e no Writer."
+]
+},
+{
+"id": "info4",
+"t": "Planilhas (Excel / Calc)",
+"r": [
+"Toda fórmula começa com = (também aceita + ou −). Célula = coluna + linha (ex.: B3).",
+"Intervalo com dois-pontos (A1:A5 = de A1 até A5); ponto e vírgula une células (A1;A5 = só A1 e A5).",
+"Referência relativa (A1) muda ao copiar; absoluta ($A$1) não muda; mista ($A1 ou A$1).",
+"Funções: =SOMA(), =MÉDIA(), =MÁXIMO(), =MÍNIMO(), =SE(teste;verdadeiro;falso), =CONT.SE(intervalo;critério), =SOMASE(), =PROCV().",
+"Erros: #DIV/0! (divisão por zero), #NOME? (função escrita errada), #REF! (referência inválida), #VALOR! (tipo errado), #N/D (valor não encontrado), ### (coluna estreita).",
+"Prioridade das operações: ^ (potência), * e /, + e −. Ex.: =2+3*2 dá 8."
+]
+},
+{
+"id": "info5",
+"t": "Internet, navegadores e e-mail",
+"r": [
+"URL: endereço (https://www.angra.rj.gov.br). HTTP transfere páginas; HTTPS é a versão segura (criptografia TLS, cadeado).",
+"DNS traduz nomes de domínio em endereços IP.",
+"Intranet: rede interna com tecnologia da internet, acesso restrito. Extranet: parte da intranet acessível a parceiros externos.",
+"E-mail: SMTP envia; POP3 e IMAP recebem (IMAP sincroniza com o servidor).",
+"Campos: Para, Cc (cópia visível), Cco (cópia oculta — os outros destinatários não veem quem está em Cco).",
+"Navegação anônima/privativa não salva histórico e cookies no computador, mas NÃO esconde a navegação do provedor, do empregador ou dos sites.",
+"Cookies: pequenos arquivos que os sites gravam para lembrar preferências e sessões.",
+"Nuvem (cloud): armazenamento e programas acessados pela internet (Google Drive, OneDrive)."
+]
+},
+{
+"id": "info6",
+"t": "Segurança da informação",
+"r": [
+"Pilares: Confidencialidade (só autorizados acessam), Integridade (não alterado indevidamente), Disponibilidade (acessível quando preciso) e Autenticidade.",
+"Vírus: precisa de hospedeiro e de execução para se propagar. Worm: se replica sozinho pela rede. Cavalo de Troia: parece legítimo e carrega código malicioso.",
+"Ransomware: criptografa os dados e cobra resgate. Spyware/keylogger: espiona e captura digitação. Backdoor: porta de acesso oculta. Bot/botnet: computador controlado remotamente.",
+"Phishing: golpe por mensagem falsa que imita instituição para roubar dados (engenharia social).",
+"Firewall filtra o tráfego da rede; antivírus detecta e remove malware.",
+"Backup completo (tudo), incremental (só o que mudou desde o último backup de qualquer tipo — mais rápido para fazer) e diferencial (o que mudou desde o último completo).",
+"Autenticação em dois fatores: algo que você sabe (senha) + algo que você tem (celular, token) ou é (biometria)."
+]
+},
+{
+"id": "info7",
+"t": "LGPD — proteção de dados (Lei 13.709/2018)",
+"r": [
+"Dado pessoal: informação relacionada a pessoa natural identificada ou identificável.",
+"Princípios (art. 6º): boa-fé + finalidade, adequação, necessidade, livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação e responsabilização e prestação de contas.",
+"Dado sensível: origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou organização religiosa, filosófica ou política, dado de saúde ou vida sexual, dado genético ou biométrico.",
+"Agentes: titular (dono dos dados), controlador (decide sobre o tratamento), operador (trata em nome do controlador), encarregado/DPO (canal de comunicação com titulares e ANPD).",
+"ANPD: Autoridade Nacional de Proteção de Dados, fiscaliza e aplica sanções.",
+"Bases legais (art. 7º): consentimento, obrigação legal, execução de políticas públicas, estudos, contrato, exercício de direitos, proteção da vida, tutela da saúde, legítimo interesse, proteção ao crédito.",
+"Art. 4º, III: a LGPD NÃO se aplica ao tratamento feito exclusivamente para segurança pública, defesa nacional, segurança do Estado ou investigação e repressão de infrações penais (que terão lei específica)."
+]
+}
+]
+},
+{
+"id": "esp",
+"nome": "Conhecimentos Específicos",
+"prova": "20 questões · PESO 2 (metade da nota!)",
+"cor": "#c0392b",
+"topicos": [
+{
+"id": "esp1",
+"t": "Estatuto Geral das Guardas Municipais (Lei 13.022/2014)",
+"r": [
+"Art. 2º: guardas municipais são instituições de caráter CIVIL, uniformizadas e armadas conforme a lei, com função de proteção municipal preventiva, ressalvadas as competências da União, dos Estados e do DF.",
+"Art. 3º — princípios mínimos: proteção dos direitos humanos fundamentais, do exercício da cidadania e das liberdades públicas; preservação da vida, redução do sofrimento e diminuição das perdas; patrulhamento preventivo; compromisso com a evolução social da comunidade; uso progressivo da força.",
+"Art. 4º: competência geral = proteção de bens, serviços, logradouros públicos municipais e instalações do Município (bens de uso comum, uso especial e dominiais).",
+"Art. 5º — competências específicas (exemplos): zelar pelos bens e serviços municipais; prevenir e inibir infrações que atentem contra eles; atuar preventivamente em locais de eventos e na proteção da população; colaborar com outros órgãos de segurança; exercer competências de TRÂNSITO (CTB ou convênio); proteger o patrimônio ecológico, histórico, cultural, arquitetônico e ambiental; encaminhar ao delegado de polícia, diante de flagrante delito, o autor da infração, preservando o local do crime; garantir atendimento de ocorrências emergenciais.",
+"Art. 6º: o Município pode criar a guarda por LEI. Art. 9º: a guarda é subordinada ao chefe do Poder Executivo municipal.",
+"Art. 7º — efetivo máximo: 0,4% da população (até 50 mil hab.); 0,3% (de 50 mil a 500 mil); 0,2% (acima de 500 mil). Angra dos Reis (~200 mil hab.) → até 0,3%.",
+"Art. 10 — requisitos de investidura: nacionalidade brasileira; gozo dos direitos políticos; quitação militar e eleitoral; nível médio completo; idade mínima de 18 anos; aptidão física, mental e psicológica; idoneidade moral comprovada por investigação social e certidões.",
+"Art. 13: controle INTERNO por corregedoria (obrigatória com efetivo acima de 50 servidores e em todas que usam arma de fogo) e controle EXTERNO por ouvidoria independente (em qualquer guarda).",
+"Art. 14: código de conduta próprio; as guardas NÃO podem ficar sujeitas a regulamentos disciplinares de natureza militar.",
+"Art. 19: a estrutura hierárquica NÃO pode usar denominação idêntica à das forças militares (postos e graduações). Art. 20: reconhecida a representatividade das guardas no Conselho Nacional de Segurança Pública e nos conselhos estaduais e municipais.",
+"Art. 21: uniformes e equipamentos padronizados, preferencialmente na cor AZUL-MARINHO.",
+"Art. 16: porte de arma de fogo conforme o Estatuto do Desarmamento; pode ser suspenso por restrição médica, decisão judicial ou justificativa da adoção da medida pelo dirigente."
+]
+},
+{
+"id": "esp2",
+"t": "Direitos humanos: conceitos, DUDH e Pacto de San José",
+"r": [
+"Características dos DH: universalidade, inerência, indivisibilidade, interdependência, inalienabilidade, imprescritibilidade, irrenunciabilidade, historicidade e vedação ao retrocesso.",
+"Gerações/dimensões: 1ª — liberdade (direitos civis e políticos); 2ª — igualdade (sociais, econômicos, culturais); 3ª — fraternidade/solidariedade (difusos: meio ambiente, paz, desenvolvimento).",
+"Declaração Universal dos Direitos Humanos: ONU, 10/12/1948 (resolução da Assembleia Geral).",
+"Pacto de San José da Costa Rica (Convenção Americana, 1969; no Brasil, Decreto 678/92): status SUPRALEGAL (acima das leis, abaixo da CF) — por isso é ilícita a prisão do depositário infiel (Súmula Vinculante 25).",
+"Súmula Vinculante 11 (algemas): só em caso de resistência, fundado receio de fuga ou perigo à integridade física própria ou alheia, justificado por escrito, sob pena de responsabilidade e nulidade.",
+"Lei 9.455/97 (tortura): crime inafiançável e insuscetível de graça ou anistia; a pena aumenta se cometido por agente público."
+]
+},
+{
+"id": "esp3",
+"t": "Direito Penal: princípios, crime e excludentes",
+"r": [
+"Legalidade/anterioridade (art. 1º do CP): não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",
+"Crime (conceito analítico): fato típico + ilícito (antijurídico) + culpável.",
+"Fato típico: conduta, resultado, nexo causal e tipicidade. Dolo: quis o resultado ou assumiu o risco. Culpa: imprudência, negligência ou imperícia.",
+"Consumado: reúne todos os elementos. Tentado: iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente (pena reduzida de 1/3 a 2/3).",
+"Excludentes de ilicitude (art. 23): estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito. O excesso doloso ou culposo é punido.",
+"Legítima defesa (art. 25): repelir injusta agressão, atual ou iminente, a direito seu ou de outrem, usando moderadamente os meios necessários. Parágrafo único (Pacote Anticrime): inclui o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém.",
+"Inimputáveis: menores de 18 anos (art. 27, sujeitos ao ECA) e doentes mentais sem capacidade de entender o caráter ilícito.",
+"Funcionário público para fins penais (art. 327): quem exerce cargo, emprego ou função pública, mesmo transitoriamente ou sem remuneração."
+]
+},
+{
+"id": "esp4",
+"t": "Crimes contra a Administração Pública",
+"r": [
+"Peculato (art. 312): o funcionário se apropria ou desvia dinheiro/bem público ou particular de que tem a posse em razão do cargo.",
+"Concussão (art. 316): EXIGIR vantagem indevida em razão da função.",
+"Corrupção passiva (art. 317): SOLICITAR ou RECEBER vantagem indevida, ou aceitar promessa dela.",
+"Corrupção ativa (art. 333): o PARTICULAR oferece ou promete vantagem ao funcionário para praticar, omitir ou retardar ato de ofício.",
+"Prevaricação (art. 319): retardar ou deixar de praticar ato de ofício, ou praticá-lo contra a lei, para satisfazer interesse ou sentimento PESSOAL.",
+"Condescendência criminosa (art. 320): deixar, por indulgência, de responsabilizar subordinado que cometeu infração.",
+"Resistência (art. 329): opor-se à execução de ato legal mediante VIOLÊNCIA ou AMEAÇA ao funcionário.",
+"Desobediência (art. 330): desobedecer a ordem legal de funcionário público (sem violência).",
+"Desacato (art. 331): desacatar funcionário público no exercício da função ou em razão dela (STF considera compatível com a CF)."
+]
+},
+{
+"id": "esp5",
+"t": "Processo Penal: inquérito, flagrante e busca",
+"r": [
+"Inquérito policial: procedimento ADMINISTRATIVO, inquisitivo, escrito, sigiloso, dispensável e indisponível (o delegado não pode arquivar — art. 17 do CPP). Presidido pelo delegado (polícia judiciária).",
+"Art. 301: QUALQUER DO POVO PODERÁ e as autoridades policiais e seus agentes DEVERÃO prender quem quer que seja encontrado em flagrante delito.",
+"Art. 302 — flagrante PRÓPRIO: está cometendo ou acaba de cometer; IMPRÓPRIO: é perseguido logo após, em situação que faça presumir ser o autor; PRESUMIDO (ficto): é encontrado logo depois com instrumentos, armas ou objetos que façam presumir ser o autor.",
+"Flagrante preparado/provocado: crime impossível (Súmula 145 do STF). Flagrante esperado: válido (a polícia só aguarda). Flagrante diferido (ação controlada): permitido por lei em organizações criminosas e drogas.",
+"Guarda Municipal: encaminha o autor ao delegado e preserva o local do crime (Lei 13.022, art. 5º, XIV).",
+"Audiência de custódia: o preso em flagrante é apresentado ao juiz em até 24 horas (art. 310 do CPP).",
+"Busca pessoal (art. 244): independe de mandado em caso de prisão, de fundada suspeita de posse de arma ou objetos de crime, ou durante busca domiciliar. A suspeita deve ser objetiva, não baseada em aparência.",
+"Preservação do local (art. 6º do CPP): a autoridade deve providenciar para que não se alterem o estado e a conservação das coisas até a chegada da perícia.",
+"Cadeia de custódia (arts. 158-A a 158-F do CPP): procedimentos para manter e documentar a história cronológica do vestígio. Começa com a preservação do local de crime; o agente público que reconhecer um vestígio de interesse fica responsável por preservá-lo.",
+"Etapas da cadeia de custódia (art. 158-B): reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte.",
+"Decreto 8.858/2016 (algemas): uso só em resistência, fundado receio de fuga ou perigo à integridade física própria ou alheia, justificado por escrito. É VEDADO algemar mulher presa durante o trabalho de parto, no trajeto até o hospital e após o parto, enquanto hospitalizada."
+]
+},
+{
+"id": "esp6",
+"t": "Estatuto do Desarmamento (Lei 10.826/2003)",
+"r": [
+"SINARM (Polícia Federal) registra armas de uso permitido; SIGMA (Exército) cuida das de uso restrito/das Forças Armadas.",
+"Registro autoriza a POSSE (manter a arma em casa ou no local de trabalho, se for o responsável). PORTE autoriza levar consigo.",
+"Idade mínima para adquirir arma de fogo: 25 anos (art. 28), com exceção de integrantes de órgãos com porte funcional.",
+"Porte das guardas municipais (art. 6º): o STF (ADIs 5538 e 5948 e ADC 38, 2021) derrubou as restrições por número de habitantes — guardas de todos os municípios podem ter porte, nos termos da lei e com formação e controle.",
+"Crimes: posse irregular de uso permitido (art. 12, detenção 1 a 3 anos); omissão de cautela — deixar menor de 18 ou deficiente mental se apoderar da arma (art. 13); porte ilegal de uso permitido (art. 14, reclusão 2 a 4 anos); disparo de arma em local habitado ou via pública (art. 15); posse ou porte de uso restrito (art. 16, reclusão 3 a 6 anos); comércio ilegal (art. 17); tráfico internacional (art. 18).",
+"O STF declarou inconstitucional a proibição de fiança dos arts. 14 e 15 (ADI 3112).",
+"Posse ou porte de arma de uso PROIBIDO é crime hediondo (Lei 8.072/90, após o Pacote Anticrime)."
+]
+},
+{
+"id": "esp7",
+"t": "Abuso de autoridade (Lei 13.869/2019)",
+"r": [
+"Sujeito ativo: qualquer agente público, servidor ou não, da administração direta ou indireta de qualquer Poder (art. 2º) — inclui o Guarda Municipal.",
+"Exige dolo específico (art. 1º, §1º): finalidade de prejudicar outra pessoa, beneficiar a si mesmo ou a terceiro, ou por mero capricho ou satisfação pessoal.",
+"Divergência na interpretação da lei ou na avaliação de fatos e provas NÃO configura abuso (§2º — afasta o 'crime de hermenêutica').",
+"Ação penal pública INCONDICIONADA (art. 3º), admitida a ação privada subsidiária se o MP não agir no prazo.",
+"Efeitos da condenação (art. 4º): obrigação de indenizar; inabilitação para cargo público de 1 a 5 anos; perda do cargo. A inabilitação e a perda do cargo exigem REINCIDÊNCIA em abuso e não são automáticas (devem ser declaradas na sentença).",
+"Exemplos de crimes: constranger preso a exibir-se à curiosidade pública ou à mídia (art. 13); invadir ou permanecer em imóvel sem autorização judicial fora das hipóteses legais (art. 22); obter prova por meio ilícito (art. 25); divulgar gravação sem relação com a prova (art. 28); antecipar, por meio de comunicação, atribuição de culpa antes de concluídas as apurações (art. 38).",
+"Sanções penais, civis e administrativas são independentes."
+]
+},
+{
+"id": "esp8",
+"t": "Trânsito (CTB — Lei 9.503/97)",
+"r": [
+"STF (RE 658.570, 2015): as guardas municipais podem exercer fiscalização de trânsito, inclusive aplicar multas, quando houver delegação/convênio com o órgão municipal.",
+"Competência municipal (art. 24 do CTB): fiscalizar e autuar infrações de circulação, estacionamento e parada; implantar sinalização; operar o trânsito.",
+"Infrações: leve (3 pontos, R$ 88,38), média (4 pontos, R$ 130,16), grave (5 pontos, R$ 195,23), gravíssima (7 pontos, R$ 293,47).",
+"Suspensão do direito de dirigir por pontos em 12 meses (Lei 14.071/2020): 20 pontos com 2 ou mais gravíssimas; 30 pontos com 1 gravíssima; 40 pontos sem gravíssima.",
+"Velocidade máxima sem sinalização em vias urbanas (art. 61): trânsito rápido 80 km/h, arterial 60, coletora 40, local 30.",
+"Embriaguez: qualquer concentração de álcool gera infração gravíssima (art. 165), multa ×10 e suspensão por 12 meses. Crime (art. 306) a partir de 0,3 mg/L no ar alveolar ou 6 dg/L de sangue, ou sinais de alteração.",
+"Recusa ao bafômetro (art. 165-A): mesmas penalidades administrativas do art. 165.",
+"Ordem de prevalência da sinalização: ordens do agente > sinais de trânsito (semáforo) > demais sinais (placas)."
+]
+},
+{
+"id": "esp9",
+"t": "ECA — Estatuto da Criança e do Adolescente (Lei 8.069/90)",
+"r": [
+"Criança: até 12 anos incompletos. Adolescente: entre 12 e 18 anos (art. 2º).",
+"Ato infracional: conduta descrita como crime ou contravenção. Criança que pratica ato infracional recebe MEDIDAS DE PROTEÇÃO (art. 101), em regra via Conselho Tutelar; adolescente, medidas SOCIOEDUCATIVAS (art. 112).",
+"Art. 106: nenhum adolescente será privado de liberdade senão em flagrante de ato infracional ou por ordem escrita e fundamentada da autoridade judiciária.",
+"Art. 172: adolescente apreendido em flagrante é encaminhado à autoridade policial competente. Art. 178: não pode ser conduzido em compartimento fechado de veículo policial em condições atentatórias à sua dignidade.",
+"Medidas socioeducativas: advertência, obrigação de reparar o dano, prestação de serviços à comunidade (até 6 meses, 8h semanais), liberdade assistida (mínimo 6 meses), semiliberdade e internação (máximo 3 anos, liberação compulsória aos 21).",
+"Conselho Tutelar: órgão permanente e autônomo, não jurisdicional; mínimo de 1 por município, com 5 membros, mandato de 4 anos, permitida recondução.",
+"Crimes do ECA: submeter criança/adolescente sob autoridade a vexame ou constrangimento (art. 232); vender bebida alcoólica a menor (art. 243); corrupção de menores (art. 244-B)."
+]
+},
+{
+"id": "esp10",
+"t": "Crimes ambientais (Lei 9.605/98)",
+"r": [
+"Pessoas jurídicas podem ser responsabilizadas penalmente (art. 3º), sem excluir as pessoas físicas autoras.",
+"Ação penal pública INCONDICIONADA (art. 26).",
+"Fauna (art. 29): matar, perseguir, caçar, apanhar ou usar animal silvestre sem permissão.",
+"Maus-tratos (art. 32): detenção de 3 meses a 1 ano; se for CÃO ou GATO, reclusão de 2 a 5 anos (Lei 14.064/2020).",
+"Flora: destruir floresta de preservação permanente (art. 38); provocar incêndio em mata ou floresta (art. 41); fabricar, vender, transportar ou soltar BALÕES (art. 42).",
+"Poluição que cause danos à saúde ou mortandade de animais (art. 54).",
+"Pichar edificação ou monumento urbano (art. 65): detenção de 3 meses a 1 ano. Grafite autorizado pelo proprietário, para valorizar o patrimônio, NÃO é crime (§2º).",
+"Atenuantes: baixo grau de instrução, arrependimento e reparação do dano. Agravantes: atingir área de unidade de conservação, à noite, em época de seca."
+]
+},
+{
+"id": "esp11",
+"t": "Lei Municipal 2.872/2012 — Guarda Civil Municipal de Angra (GCMAR)",
+"r": [
+"Art. 1º: cria a Guarda Civil Municipal de Angra dos Reis (GCMAR), corporação uniformizada, armada e/ou desarmada, com base no art. 144, §8º, da CF e na Lei Orgânica do Município. Na origem, era subordinada à Subsecretaria de Segurança (hoje a área é da Secretaria Municipal de Segurança Pública).",
+"Art. 3º: cria 400 cargos efetivos de Guarda Civil Municipal.",
+"Art. 4º: finalidades da GCMAR. Art. 5º: funções institucionais — entre elas, prestar assistência aos demais órgãos municipais no exercício do poder de polícia administrativa (posturas, saúde pública, meio ambiente, trânsito e transportes, ordenamento e uso do espaço urbano).",
+"Art. 6º: o Regimento Interno é instituído por DECRETO, em até 180 dias.",
+"Art. 7º: requisitos de investidura; inciso VIII exige altura mínima de 1,65 m (homens) e 1,60 m (mulheres).",
+"Art. 8º: o concurso é composto por 6 etapas (o edital de 2026 organiza o certame em 7 fases).",
+"Art. 9º: bolsa-auxílio de 70% do vencimento inicial durante o Curso de Formação, sem vínculo empregatício.",
+"Arts. 19 a 21 — armamento: art. 20, trabalho armado só onde houver comprovada necessidade, com autorização expressa do Chefe do Poder Executivo; art. 21, é vedado usar guardas na segurança pessoal de autoridades, salvo autorização expressa do Chefe do Executivo.",
+"Art. 22: aplica aos guardas o Regime Jurídico Único (Lei 412/1995). O art. 23 foi revogado pela Lei 2.961/2012.",
+"O antigo cargo de Vigilante (Lei 1.683/2006) foi tratado pela lei na transição para a GCMAR.",
+"Concurso 2026: vencimento R$ 3.872,27 + 30% de periculosidade; curso de formação de no mínimo 524 horas. Leia a lei completa no portal de legislação da Prefeitura."
+]
+},
+{
+"id": "esp12",
+"t": "Uso da força: Lei 13.060/2014, Decreto 12.341/2024 e Portaria 855/2025",
+"r": [
+"Lei 13.060/2014: prioriza instrumentos de menor potencial ofensivo (spray, taser, bastão) observando legalidade, necessidade, razoabilidade e proporcionalidade. NÃO é legítimo o uso de arma de fogo contra pessoa em fuga desarmada ou que não represente risco imediato, nem contra veículo que desrespeite bloqueio, salvo risco imediato de morte ou lesão.",
+"Uso progressivo da força: presença, verbalização, controle de contato, técnicas de submissão, táticas defensivas não letais, força letal — sempre proporcional à resistência.",
+"Decreto 12.341/2024 (DOU de 24/12/2024): regulamenta a Lei 13.060 e disciplina o uso da força e dos instrumentos de menor potencial ofensivo pelos profissionais de segurança pública.",
+"Princípios gerais de uso da força do decreto (art. 2º): começam por legalidade, precaução e necessidade, seguidos de proporcionalidade e razoabilidade, entre outros.",
+"A arma de fogo é o ÚLTIMO recurso. O decreto prevê atualização da matriz curricular nacional de formação e o apoio financeiro do MJSP às ações de qualificação.",
+"Portaria MJSP 855, de 17/01/2025: regulamenta o Decreto 12.341 e traz diretrizes complementares (alterada pela Portaria MJSP 1.121/2026). A Portaria 856/2025 criou o Comitê Nacional de Monitoramento do Uso da Força.",
+"O registro das ações deve ser documentado, preferencialmente com câmeras corporais."
+]
+},
+{
+"id": "esp13",
+"t": "Normas internacionais na atuação policial e tortura",
+"r": [
+"Código de Conduta para os Funcionários Responsáveis pela Aplicação da Lei (ONU, Res. 34/169, 1979): respeitar e proteger a dignidade humana; usar a força só quando estritamente necessária e na medida exigida; nunca infligir, instigar ou tolerar tortura (nem por ordem superior); proteger a saúde de quem está sob custódia; combater a corrupção; manter sigilo de informações.",
+"Princípios Básicos sobre o Uso da Força e Armas de Fogo (ONU, Havana, 1990): arma de fogo só em legítima defesa própria ou de terceiros contra ameaça iminente de morte ou ferimento grave, para evitar crime particularmente grave que ameace vidas, ou para deter quem represente esse perigo e resista. Antes, o agente deve identificar-se e advertir claramente, se possível.",
+"Convenção da ONU contra a Tortura (Decreto 40/1991): nenhuma circunstância excepcional (guerra, instabilidade, emergência) e nenhuma ordem de superior justificam a tortura.",
+"Lei 9.455/1997: tortura é constranger alguém com violência ou grave ameaça causando sofrimento físico ou mental para obter informação/confissão, provocar ação criminosa ou por discriminação racial ou religiosa; também submeter pessoa sob guarda a intenso sofrimento como castigo. Reclusão de 2 a 8 anos.",
+"Quem se omite diante da tortura quando tinha o dever de evitá-la ou apurá-la: detenção de 1 a 4 anos. Agente público: pena aumentada de 1/6 a 1/3. A condenação gera perda do cargo e interdição pelo dobro do prazo da pena. Crime inafiançável e insuscetível de graça ou anistia.",
+"Regras de Bangkok (ONU, 2010): regras para o tratamento de mulheres presas e medidas não privativas de liberdade para mulheres infratoras — atenção a gestantes, mães, saúde e higiene; não usar contenção em mulheres em trabalho de parto, no parto e logo após.",
+"CF, art. 5º, §2º: os direitos da Constituição não excluem os de tratados internacionais. §3º: tratados de DH aprovados com rito de emenda (3/5, 2 turnos, cada Casa) equivalem a emendas constitucionais."
+]
+},
+{
+"id": "esp14",
+"t": "Maria da Penha, racismo e população em situação de rua",
+"r": [
+"Lei 11.340/2006 (Maria da Penha): violência doméstica e familiar contra a mulher é qualquer ação ou omissão baseada no GÊNERO que cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial — no âmbito da unidade doméstica, da família ou de relação íntima de afeto, independentemente de coabitação.",
+"Formas de violência (art. 7º): física, psicológica, sexual, patrimonial e moral.",
+"Não se aplica a Lei 9.099/95 aos crimes com violência doméstica contra a mulher (art. 41): sem transação penal nem suspensão do processo. Lesão corporal nesse contexto é ação penal pública incondicionada (Súmula 542 do STJ).",
+"Descumprir medida protetiva de urgência é crime (art. 24-A). Afastamento do agressor do lar (art. 12-C): pelo juiz; pelo delegado, se o município não for sede de comarca; pelo policial, se também não houver delegado disponível — com comunicação ao juiz em 24 horas.",
+"Feminicídio passou a ser crime autônomo (art. 121-A do CP, Lei 14.994/2024), com pena de 20 a 40 anos.",
+"Lei 7.716/1989 (racismo): pune crimes resultantes de discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional. A injúria racial foi incluída na lei (art. 2º-A, Lei 14.532/2023), com reclusão de 2 a 5 anos. O racismo é inafiançável e imprescritível (CF, art. 5º, XLII). O STF enquadrou a homotransfobia como racismo (ADO 26).",
+"Decreto 7.053/2009: Política Nacional para a População em Situação de Rua. Define o grupo como população heterogênea, em pobreza extrema, com vínculos familiares interrompidos ou fragilizados e sem moradia convencional regular, que usa logradouros e áreas degradadas como moradia e sustento.",
+"Princípios: respeito à dignidade, direito à convivência familiar e comunitária, valorização da vida e da cidadania, atendimento humanizado e universalizado, respeito às diferenças.",
+"STF (ADPF 976, 2023): é proibido recolher à força bens e pertences das pessoas em situação de rua e removê-las ou transportá-las compulsoriamente."
+]
+},
+{
+"id": "esp15",
+"t": "Juizados Especiais Criminais (Lei 9.099/1995)",
+"r": [
+"Infrações de menor potencial ofensivo (art. 61): todas as contravenções penais e os crimes com pena máxima não superior a 2 anos, cumulada ou não com multa.",
+"Critérios (art. 62): oralidade, simplicidade, informalidade, economia processual e celeridade, buscando a reparação do dano e a pena não privativa de liberdade.",
+"Termo circunstanciado (art. 69): a autoridade que toma conhecimento lavra o TCO e encaminha ao Juizado. Se o autor for encaminhado imediatamente ou assumir o compromisso de comparecer, NÃO se impõe prisão em flagrante nem se exige fiança.",
+"Composição civil dos danos (art. 74): em ação privada ou pública condicionada, o acordo homologado acarreta renúncia ao direito de queixa ou representação.",
+"Transação penal (art. 76): o MP propõe pena restritiva de direitos ou multa imediata. Não cabe se o autor já foi beneficiado nos últimos 5 anos.",
+"Lesão corporal leve e lesão culposa dependem de REPRESENTAÇÃO da vítima (art. 88).",
+"Suspensão condicional do processo (art. 89): crimes com pena MÍNIMA igual ou inferior a 1 ano; período de prova de 2 a 4 anos.",
+"Não se aplica à violência doméstica contra a mulher (Lei 11.340, art. 41)."
+]
+},
+{
+"id": "esp16",
+"t": "Crimes contra a pessoa e o patrimônio",
+"r": [
+"Homicídio (art. 121): matar alguém; simples, privilegiado (relevante valor social/moral ou violenta emoção logo após injusta provocação) e qualificado (hediondo).",
+"Lesão corporal (art. 129): ofender a integridade corporal ou a saúde. Leve, grave, gravíssima e seguida de morte.",
+"Ameaça (art. 147): ameaçar alguém de mal injusto e grave. Violência psicológica contra a mulher é crime próprio (art. 147-B).",
+"Furto (art. 155): subtrair coisa alheia móvel, SEM violência. Furto noturno aumenta a pena em 1/3.",
+"Roubo (art. 157): subtrair coisa alheia móvel COM violência ou grave ameaça. Extorsão (art. 158): constranger alguém a fazer algo para obter vantagem econômica.",
+"Dano (art. 163): destruir, inutilizar ou deteriorar coisa alheia; é QUALIFICADO quando contra patrimônio da União, Estado, DF ou MUNICÍPIO — tema típico da guarda.",
+"Apropriação indébita (art. 168): apropriar-se de coisa alheia de que tem a posse. Estelionato (art. 171): obter vantagem ilícita induzindo alguém em erro (em regra depende de representação).",
+"Receptação (art. 180): adquirir, receber, transportar ou ocultar coisa que sabe ser produto de crime."
+]
+},
+{
+"id": "esp17",
+"t": "Ciclomotores, bicicletas elétricas e autopropelidos (CONTRAN 947/2022 e 996/2023)",
+"r": [
+"Resolução CONTRAN 947/2022: tratava de ciclomotores, equipamentos de mobilidade individual autopropelidos, bicicletas com motor auxiliar e equipamentos obrigatórios.",
+"Resolução CONTRAN 996/2023 (em vigor desde 03/07/2023): disciplina o trânsito, em via pública, de ciclomotores, bicicletas elétricas e equipamentos de mobilidade individual autopropelidos.",
+"Ciclomotor: veículo de 2 ou 3 rodas com motor de até 50 cm³ ou elétrico de até 4 kW, velocidade máxima de fabricação de 50 km/h. Exige registro, emplacamento, licenciamento e habilitação (ACC ou CNH categoria A), além de capacete.",
+"Bicicleta elétrica: motor auxiliar elétrico que só funciona quando o ciclista pedala (sem acelerador), potência de até 1.000 W e assistência até 32 km/h. Não exige habilitação nem placa.",
+"Autopropelido (patinete elétrico, monociclo etc.): velocidade máxima de fabricação de 32 km/h, com limites de largura e distância entre eixos.",
+"Bicicletas elétricas e autopropelidos circulam em ciclovias, ciclofaixas e ciclorrotas e em vias com velocidade máxima regulamentada de até 40 km/h; em áreas de pedestres, em velocidade compatível com a segurança deles.",
+"Cabe ao órgão com circunscrição sobre a via (no caso das vias municipais, o Município) regulamentar a circulação desses equipamentos."
+]
+}
+]
+}
+],
+"questoes": [
+{
+"t": "pt1",
+"q": "Em um texto que defende que 'a presença da guarda nas praças reduz pequenos furtos', a alternativa que EXTRAPOLA o texto é:",
+"o": [
+"O autor associa presença da guarda e prevenção.",
+"O texto trata de furtos em espaços públicos.",
+"O autor afirma que a guarda acaba com toda a criminalidade da cidade.",
+"A ideia central envolve prevenção.",
+"O texto relaciona segurança e espaço público."
+],
+"c": 2,
+"e": "Afirmar que acaba com TODA a criminalidade vai além do que foi dito: é extrapolação. Desconfie de generalizações absolutas."
+},
+{
+"t": "pt1",
+"q": "Na frase 'O guarda estava cansado; CONTUDO, permaneceu no posto', o conectivo destacado expressa ideia de:",
+"o": [
+"conclusão",
+"oposição",
+"causa",
+"adição",
+"condição"
+],
+"c": 1,
+"e": "'Contudo' é conjunção adversativa, equivalente a 'mas', 'porém', 'entretanto'."
+},
+{
+"t": "pt1",
+"q": "'EMBORA chovesse, a ronda foi realizada.' A conjunção destacada pode ser substituída, sem alteração de sentido, por:",
+"o": [
+"Porque",
+"Ainda que",
+"Portanto",
+"Assim que",
+"Caso"
+],
+"c": 1,
+"e": "'Embora' é concessiva; 'ainda que' e 'mesmo que' também são concessivas."
+},
+{
+"t": "pt2",
+"q": "Um boletim de ocorrência deve apresentar predominantemente o tipo textual:",
+"o": [
+"injuntivo",
+"argumentativo",
+"narrativo",
+"poético",
+"publicitário"
+],
+"c": 2,
+"e": "O B.O. relata fatos em sequência temporal, com objetividade: é predominantemente narrativo."
+},
+{
+"t": "pt2",
+"q": "Um editorial de jornal que defende mais investimentos em segurança é exemplo de texto predominantemente:",
+"o": [
+"descritivo",
+"dissertativo-argumentativo",
+"narrativo",
+"instrucional",
+"expositivo neutro"
+],
+"c": 1,
+"e": "Editorial defende a opinião do veículo com argumentos."
+},
+{
+"t": "pt3",
+"q": "Assinale a alternativa em que TODAS as palavras estão grafadas de acordo com o Novo Acordo Ortográfico:",
+"o": [
+"idéia, vôo, heróico",
+"ideia, voo, heroico",
+"ideia, vôo, heroico",
+"idéia, voo, heróico",
+"ideia, voo, heróico"
+],
+"c": 1,
+"e": "O acordo eliminou o acento de ditongos abertos em paroxítonas (ideia, heroico) e do hiato 'oo' (voo)."
+},
+{
+"t": "pt3",
+"q": "Complete corretamente: 'Ele não compareceu ao plantão, mas não explicou ____ . Ninguém sabe o ____ da falta.'",
+"o": [
+"porque / por quê",
+"por quê / porquê",
+"porquê / por que",
+"por que / porque",
+"porque / porquê"
+],
+"c": 1,
+"e": "Em final de frase, 'por quê' (acentuado). Como substantivo, com artigo, 'o porquê'."
+},
+{
+"t": "pt3",
+"q": "A palavra acentuada por ser proparoxítona é:",
+"o": [
+"também",
+"fácil",
+"público",
+"café",
+"órgão"
+],
+"c": 2,
+"e": "Pú-bli-co: tônica na antepenúltima sílaba. Toda proparoxítona é acentuada."
+},
+{
+"t": "pt4",
+"q": "Assinale a frase correta quanto ao uso dos pronomes:",
+"o": [
+"Este relatório é para mim assinar.",
+"Entre eu e você não há problemas.",
+"Trouxeram o documento para eu assinar.",
+"Deram o aviso para mim fazer a ronda.",
+"Isso é para mim resolver amanhã."
+],
+"c": 2,
+"e": "Antes de verbo no infinitivo que tem sujeito, usa-se pronome reto: 'para EU assinar'. Após preposição sem verbo: 'entre mim e você'."
+},
+{
+"t": "pt5",
+"q": "Em 'Houve muitas ocorrências no feriado', a oração é classificada como:",
+"o": [
+"de sujeito simples",
+"de sujeito composto",
+"sem sujeito",
+"de sujeito indeterminado",
+"de sujeito oculto"
+],
+"c": 2,
+"e": "Haver no sentido de existir é impessoal: a oração não tem sujeito e o verbo fica no singular."
+},
+{
+"t": "pt5",
+"q": "Em 'Guarda, registre a ocorrência', o termo 'Guarda' é:",
+"o": [
+"sujeito",
+"aposto",
+"vocativo",
+"objeto direto",
+"adjunto adnominal"
+],
+"c": 2,
+"e": "Vocativo é o termo usado para chamar ou interpelar o interlocutor, isolado por vírgula."
+},
+{
+"t": "pt6",
+"q": "Assinale a frase correta quanto à concordância:",
+"o": [
+"Haviam muitos guardas no evento.",
+"Fazem dois anos que entrei.",
+"Devem haver soluções para o caso.",
+"Houve várias denúncias na semana.",
+"Existe muitas reclamações."
+],
+"c": 3,
+"e": "'Houve' (haver = existir) é impessoal. 'Existir' concorda: 'Existem muitas reclamações'. 'Faz dois anos' e 'Deve haver' ficam no singular."
+},
+{
+"t": "pt6",
+"q": "Está correta a concordância nominal em:",
+"o": [
+"Seguem anexo as certidões.",
+"É proibida entrada de pessoas estranhas.",
+"Ela ficou meia preocupada.",
+"Havia menas viaturas.",
+"Seguem anexas as certidões."
+],
+"c": 4,
+"e": "'Anexo' concorda com o substantivo: certidões anexas. 'Menos' é invariável; 'meio' (advérbio) não varia; sem artigo: 'É proibido entrada'."
+},
+{
+"t": "pt7",
+"q": "Está correta quanto à regência verbal a frase:",
+"o": [
+"Os guardas assistiram o desfile.",
+"O candidato aspira ao cargo de guarda.",
+"Prefiro estudar do que dormir.",
+"Ele chegou na delegacia às 9h.",
+"Os motoristas devem obedecer as placas."
+],
+"c": 1,
+"e": "Aspirar (desejar) exige 'a'. Correto também: assistir AO desfile, preferir X A Y, chegar À delegacia, obedecer ÀS placas."
+},
+{
+"t": "pt8",
+"q": "O acento grave indicativo de crase está correto em:",
+"o": [
+"Fui à pé até a base.",
+"Entreguei o relatório à ele.",
+"Chegamos às 14 horas.",
+"Começou à chover.",
+"Ficaram frente à frente."
+],
+"c": 2,
+"e": "Horas determinadas pedem crase. Não há crase antes de masculino (pé), pronome pessoal (ele), verbo (chover) e entre palavras repetidas."
+},
+{
+"t": "pt8",
+"q": "Indique a frase em que o uso da crase é FACULTATIVO:",
+"o": [
+"Vou à praia amanhã.",
+"Refiro-me à minha equipe.",
+"Saiu às pressas.",
+"Fez tudo à risca.",
+"Assisti à reunião."
+],
+"c": 1,
+"e": "Antes de pronome possessivo feminino a crase é facultativa: 'à minha' ou 'a minha'."
+},
+{
+"t": "pt9",
+"q": "A pontuação está correta em:",
+"o": [
+"Os guardas municipais, fizeram a ronda.",
+"O comandante disse que, a ronda começaria cedo.",
+"Ontem à noite, a equipe atendeu três ocorrências.",
+"A equipe atendeu, três ocorrências.",
+"Os moradores do bairro, agradeceram."
+],
+"c": 2,
+"e": "Adjunto adverbial deslocado ('Ontem à noite') pode ser isolado por vírgula. É proibido separar sujeito do verbo ou verbo do complemento."
+},
+{
+"t": "pt10",
+"q": "Assinale a frase em que a palavra destacada está empregada corretamente:",
+"o": [
+"O juiz expediu um MANDATO de prisão.",
+"O guarda pediu DESCRIÇÃO sobre o caso sigiloso.",
+"O infrator foi pego em FLAGRANTE.",
+"O motorista INFLIGIU a lei de trânsito.",
+"O vereador cumpriu seu MANDADO de 4 anos."
+],
+"c": 2,
+"e": "Flagrante = evidente/no ato. Mandado é ordem judicial; mandato é período de exercício; discrição = reserva; infringir = violar (infligir = aplicar pena)."
+},
+{
+"t": "pt10",
+"q": "Em 'A cidade inteira aplaudiu a guarda', há a figura de linguagem:",
+"o": [
+"metonímia",
+"hipérbole isolada",
+"antítese",
+"eufemismo",
+"onomatopeia"
+],
+"c": 0,
+"e": "Usa-se 'cidade' no lugar de 'moradores' (continente pelo conteúdo): metonímia."
+},
+{
+"t": "pt11",
+"q": "Segundo o Manual de Redação da Presidência da República, para ofício dirigido a um Prefeito usa-se o tratamento:",
+"o": [
+"Vossa Senhoria",
+"Vossa Magnificência",
+"Vossa Excelência",
+"Ilustríssimo Senhor",
+"Digníssimo Senhor"
+],
+"c": 2,
+"e": "Prefeitos recebem 'Vossa Excelência'. 'Digníssimo' e 'Ilustríssimo' foram abolidos."
+},
+{
+"t": "pt11",
+"q": "O fecho adequado para comunicação oficial dirigida a autoridade de hierarquia SUPERIOR é:",
+"o": [
+"Atenciosamente",
+"Cordialmente",
+"Respeitosamente",
+"Abraços",
+"Saudações"
+],
+"c": 2,
+"e": "'Respeitosamente' para superiores; 'Atenciosamente' para mesma hierarquia ou inferior."
+},
+{
+"t": "pt11",
+"q": "De acordo com o Manual de Redação (2018), o ofício, o aviso e o memorando:",
+"o": [
+"foram extintos",
+"passaram a seguir o padrão ofício",
+"só podem ser enviados por e-mail",
+"devem usar 'Ilustríssimo'",
+"têm estruturas totalmente diferentes"
+],
+"c": 1,
+"e": "A 3ª edição unificou os três documentos no chamado 'padrão ofício'."
+},
+{
+"t": "rl1",
+"q": "Qual das sentenças abaixo é uma proposição lógica?",
+"o": [
+"Que horas começa o plantão?",
+"Feche o portão!",
+"Angra dos Reis fica no Rio de Janeiro.",
+"x + 3 = 10",
+"Que dia lindo!"
+],
+"c": 2,
+"e": "Proposição é frase declarativa que pode ser julgada V ou F. Perguntas, ordens, exclamações e sentenças abertas não são proposições."
+},
+{
+"t": "rl1",
+"q": "Sabendo que p é verdadeira e q é falsa, é verdadeira a proposição:",
+"o": [
+"p ∧ q",
+"p → q",
+"~p ∨ q",
+"p ∨ q",
+"p ↔ q"
+],
+"c": 3,
+"e": "A disjunção só é falsa se ambas forem falsas; com p verdadeira, p ∨ q é V. p → q é V→F = F."
+},
+{
+"t": "rl2",
+"q": "Uma proposição composta formada por 4 proposições simples tem tabela-verdade com quantas linhas?",
+"o": [
+"4",
+"8",
+"12",
+"16",
+"32"
+],
+"c": 3,
+"e": "Nº de linhas = 2ⁿ = 2⁴ = 16."
+},
+{
+"t": "rl2",
+"q": "A proposição 'Chove ou não chove' é um exemplo de:",
+"o": [
+"contradição",
+"contingência",
+"tautologia",
+"sentença aberta",
+"negação"
+],
+"c": 2,
+"e": "p ∨ ~p é sempre verdadeira: tautologia."
+},
+{
+"t": "rl3",
+"q": "A negação de 'O guarda está de serviço e está armado' é:",
+"o": [
+"O guarda não está de serviço e não está armado.",
+"O guarda não está de serviço ou não está armado.",
+"O guarda está de serviço ou está armado.",
+"Se o guarda está de serviço, então está armado.",
+"O guarda não está de serviço e está armado."
+],
+"c": 1,
+"e": "De Morgan: ~(p ∧ q) = ~p ∨ ~q. Troca o 'e' por 'ou' e nega as duas."
+},
+{
+"t": "rl3",
+"q": "A negação de 'Se Pedro estuda, então ele é aprovado' é:",
+"o": [
+"Se Pedro não estuda, então não é aprovado.",
+"Pedro não estuda e não é aprovado.",
+"Pedro estuda e não é aprovado.",
+"Pedro não estuda ou é aprovado.",
+"Se Pedro é aprovado, então estuda."
+],
+"c": 2,
+"e": "~(p → q) = p ∧ ~q: mantém o primeiro, troca por 'e' e nega o segundo (MANÉ)."
+},
+{
+"t": "rl3",
+"q": "Uma proposição equivalente a 'Se chove, então a rua fica molhada' é:",
+"o": [
+"Se a rua fica molhada, então chove.",
+"Se não chove, então a rua não fica molhada.",
+"Se a rua não fica molhada, então não chove.",
+"Chove e a rua não fica molhada.",
+"Não chove e a rua fica molhada."
+],
+"c": 2,
+"e": "Contrapositiva: p → q ≡ ~q → ~p. Também equivale a 'Não chove ou a rua fica molhada'."
+},
+{
+"t": "rl4",
+"q": "A negação de 'Todos os guardas são aprovados no TAF' é:",
+"o": [
+"Nenhum guarda é aprovado no TAF.",
+"Algum guarda não é aprovado no TAF.",
+"Todos os guardas são reprovados no TAF.",
+"Algum guarda é aprovado no TAF.",
+"Nenhum guarda é reprovado."
+],
+"c": 1,
+"e": "A negação de 'Todo A é B' é 'Algum A não é B'."
+},
+{
+"t": "rl5",
+"q": "Qual o próximo número da sequência 2, 5, 10, 17, 26, ...?",
+"o": [
+"35",
+"36",
+"37",
+"38",
+"34"
+],
+"c": 2,
+"e": "Diferenças: 3, 5, 7, 9 → próxima 11. 26 + 11 = 37 (são n² + 1)."
+},
+{
+"t": "rl6",
+"q": "De quantas maneiras é possível escolher 2 guardas, entre 6, para formar uma dupla de patrulha (sem distinção de função)?",
+"o": [
+"12",
+"15",
+"30",
+"36",
+"20"
+],
+"c": 1,
+"e": "A ordem não importa: C(6,2) = 6·5/2 = 15."
+},
+{
+"t": "rl6",
+"q": "Quantos anagramas tem a palavra RONDA?",
+"o": [
+"24",
+"60",
+"100",
+"120",
+"720"
+],
+"c": 3,
+"e": "5 letras distintas: 5! = 120."
+},
+{
+"t": "rl7",
+"q": "Lançando um dado comum, qual a probabilidade de sair um número maior que 4?",
+"o": [
+"1/6",
+"1/3",
+"1/2",
+"2/3",
+"5/6"
+],
+"c": 1,
+"e": "Favoráveis: 5 e 6 (2 casos) em 6 possíveis = 2/6 = 1/3."
+},
+{
+"t": "rl8",
+"q": "4 guardas fazem a vistoria de um parque em 6 horas. Mantido o ritmo, 8 guardas fariam a mesma vistoria em:",
+"o": [
+"12 horas",
+"4 horas",
+"3 horas",
+"2 horas",
+"8 horas"
+],
+"c": 2,
+"e": "Grandezas inversamente proporcionais: dobrando os guardas, o tempo cai pela metade: 3 horas."
+},
+{
+"t": "rl9",
+"q": "Um salário de R$ 3.872,27 recebe adicional de 30%. O valor aproximado total é:",
+"o": [
+"R$ 4.258,00",
+"R$ 4.840,00",
+"R$ 5.033,95",
+"R$ 5.162,00",
+"R$ 4.950,00"
+],
+"c": 2,
+"e": "3.872,27 × 1,30 = 5.033,95."
+},
+{
+"t": "rl9",
+"q": "Um produto sofre aumento de 20% e depois desconto de 20%. Em relação ao preço inicial, o preço final:",
+"o": [
+"é igual",
+"é 4% maior",
+"é 4% menor",
+"é 2% menor",
+"é 10% menor"
+],
+"c": 2,
+"e": "1,20 × 0,80 = 0,96 → 4% menor."
+},
+{
+"t": "adm1",
+"q": "Integra a Administração Pública INDIRETA:",
+"o": [
+"a Secretaria Municipal de Segurança",
+"a Guarda Civil Municipal",
+"uma autarquia municipal",
+"a Câmara de Vereadores",
+"o Gabinete do Prefeito"
+],
+"c": 2,
+"e": "Indireta: autarquias, fundações públicas, empresas públicas e sociedades de economia mista. Secretarias e a Guarda são órgãos da administração direta."
+},
+{
+"t": "adm1",
+"q": "A distribuição de competências entre órgãos de uma mesma pessoa jurídica, com hierarquia, chama-se:",
+"o": [
+"descentralização",
+"desconcentração",
+"delegação legislativa",
+"outorga",
+"privatização"
+],
+"c": 1,
+"e": "Desconcentração ocorre dentro da mesma pessoa jurídica (órgãos). Descentralização envolve outra pessoa jurídica."
+},
+{
+"t": "adm2",
+"q": "São princípios expressos no caput do art. 37 da Constituição:",
+"o": [
+"legalidade, impessoalidade, moralidade, publicidade e eficiência",
+"legalidade, razoabilidade, moralidade, publicidade e economia",
+"supremacia, impessoalidade, moralidade, motivação e eficiência",
+"legalidade, proporcionalidade, finalidade, publicidade e eficiência",
+"legitimidade, impessoalidade, moralidade, probidade e eficiência"
+],
+"c": 0,
+"e": "LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência."
+},
+{
+"t": "adm2",
+"q": "A proibição de constar nomes ou imagens que caracterizem promoção pessoal de autoridades na publicidade oficial decorre principalmente do princípio da:",
+"o": [
+"eficiência",
+"impessoalidade",
+"continuidade",
+"autotutela",
+"hierarquia"
+],
+"c": 1,
+"e": "Art. 37, §1º, CF: a publicidade deve ser educativa/informativa, sem promoção pessoal — impessoalidade."
+},
+{
+"t": "adm3",
+"q": "O poder que permite à Administração aplicar sanção a um servidor que cometeu falta funcional é o poder:",
+"o": [
+"de polícia",
+"regulamentar",
+"disciplinar",
+"normativo",
+"vinculado de polícia"
+],
+"c": 2,
+"e": "Poder disciplinar atinge servidores e quem tem vínculo especial com a Administração."
+},
+{
+"t": "adm3",
+"q": "Quando o agente público atua fora dos limites de sua competência, ocorre:",
+"o": [
+"desvio de finalidade",
+"excesso de poder",
+"poder discricionário",
+"revogação",
+"convalidação obrigatória"
+],
+"c": 1,
+"e": "Excesso de poder = vício de competência. Desvio de finalidade = fim diverso do interesse público."
+},
+{
+"t": "adm4",
+"q": "São atributos do poder de polícia:",
+"o": [
+"discricionariedade, autoexecutoriedade e coercibilidade",
+"hierarquia, disciplina e tipicidade",
+"gratuidade, continuidade e universalidade",
+"imperatividade, eficiência e motivação",
+"legalidade, publicidade e moralidade"
+],
+"c": 0,
+"e": "DAC: Discricionariedade, Autoexecutoriedade e Coercibilidade."
+},
+{
+"t": "adm4",
+"q": "A atuação preventiva da Guarda Municipal na proteção de bens e logradouros públicos caracteriza-se como:",
+"o": [
+"polícia judiciária",
+"polícia administrativa",
+"poder hierárquico",
+"poder regulamentar",
+"atividade jurisdicional"
+],
+"c": 1,
+"e": "A polícia administrativa atua sobre bens, direitos e atividades, em regra de forma preventiva. Polícia judiciária investiga crimes."
+},
+{
+"t": "adm4",
+"q": "Segundo o STF (Tema 532), na delegação do poder de polícia a estatais de direito privado, é INDELEGÁVEL a fase de:",
+"o": [
+"fiscalização",
+"sanção",
+"consentimento",
+"ordem de polícia",
+"todas podem ser delegadas"
+],
+"c": 3,
+"e": "Consentimento, fiscalização e sanção podem ser delegados nas condições fixadas pelo STF; a ordem de polícia (criar a norma) não."
+},
+{
+"t": "adm5",
+"q": "São elementos SEMPRE vinculados do ato administrativo:",
+"o": [
+"motivo, objeto e forma",
+"competência, finalidade e forma",
+"motivo e objeto",
+"competência, motivo e finalidade",
+"objeto, forma e finalidade"
+],
+"c": 1,
+"e": "Competência, finalidade e forma são vinculados; motivo e objeto podem ser discricionários (mérito)."
+},
+{
+"t": "adm5",
+"q": "A retirada de um ato administrativo VÁLIDO por razões de conveniência e oportunidade denomina-se:",
+"o": [
+"anulação",
+"cassação",
+"revogação",
+"caducidade",
+"convalidação"
+],
+"c": 2,
+"e": "Revogação: ato legal, motivo de mérito, efeitos ex nunc, feita só pela própria Administração."
+},
+{
+"t": "adm5",
+"q": "Sobre a anulação do ato administrativo, é correto afirmar:",
+"o": [
+"Só pode ser feita pelo Poder Judiciário.",
+"Decorre de inconveniência do ato.",
+"Produz efeitos apenas para o futuro, como regra.",
+"Pode ser feita pela Administração ou pelo Judiciário, por ilegalidade.",
+"Não está sujeita a prazo algum."
+],
+"c": 3,
+"e": "Anulação = ilegalidade; feita pela própria Administração (autotutela) ou pelo Judiciário; em regra retroage; prazo de 5 anos para atos favoráveis ao particular de boa-fé."
+},
+{
+"t": "adm6",
+"q": "O prazo de validade de um concurso público é de:",
+"o": [
+"até 1 ano, improrrogável",
+"até 2 anos, prorrogável uma vez por igual período",
+"até 4 anos, prorrogável indefinidamente",
+"exatamente 2 anos, improrrogável",
+"até 3 anos, prorrogável uma vez"
+],
+"c": 1,
+"e": "Art. 37, III, CF."
+},
+{
+"t": "adm6",
+"q": "O servidor nomeado para cargo de provimento efetivo adquire estabilidade após:",
+"o": [
+"2 anos de efetivo exercício",
+"3 anos de efetivo exercício e avaliação especial de desempenho",
+"5 anos de serviço",
+"1 ano de estágio probatório",
+"a posse"
+],
+"c": 1,
+"e": "Art. 41 da CF."
+},
+{
+"t": "adm7",
+"q": "Uma viatura da Guarda Municipal, em serviço, colide com um carro particular. Segundo a CF, o Município responde:",
+"o": [
+"apenas se o guarda agiu com dolo",
+"objetivamente, independentemente de culpa, com direito de regresso contra o guarda se houver dolo ou culpa",
+"somente após condenação criminal do guarda",
+"subjetivamente, devendo a vítima provar culpa do Município",
+"não responde, pois a responsabilidade é do guarda"
+],
+"c": 1,
+"e": "Art. 37, §6º: responsabilidade objetiva do Estado; regresso contra o agente apenas com dolo ou culpa."
+},
+{
+"t": "adm7",
+"q": "Exclui a responsabilidade civil do Estado:",
+"o": [
+"culpa leve do agente",
+"culpa exclusiva da vítima",
+"o agente estar de folga mas usando a viatura oficial em serviço",
+"dano de pequeno valor",
+"prova de que o agente era concursado"
+],
+"c": 1,
+"e": "Excludentes: culpa exclusiva da vítima, caso fortuito/força maior e fato exclusivo de terceiro."
+},
+{
+"t": "adm8",
+"q": "Uma praça pública é classificada como bem:",
+"o": [
+"dominical",
+"de uso especial",
+"de uso comum do povo",
+"particular",
+"privado do Município"
+],
+"c": 2,
+"e": "Ruas, praças e praias são bens de uso comum do povo."
+},
+{
+"t": "adm8",
+"q": "É característica dos bens públicos:",
+"o": [
+"podem ser adquiridos por usucapião",
+"são livremente penhoráveis",
+"são imprescritíveis, não podendo ser usucapidos",
+"todos podem ser vendidos livremente",
+"podem ser dados em hipoteca"
+],
+"c": 2,
+"e": "Bens públicos são imprescritíveis (arts. 183, §3º, e 191 da CF), impenhoráveis e não oneráveis."
+},
+{
+"t": "adm9",
+"q": "Após a Lei 14.230/2021, para configurar ato de improbidade administrativa é necessário:",
+"o": [
+"apenas culpa grave",
+"dolo",
+"apenas dano ao erário, sem exigir intenção",
+"condenação criminal prévia",
+"que o agente seja concursado"
+],
+"c": 1,
+"e": "A reforma eliminou a modalidade culposa: todo ato de improbidade exige dolo."
+},
+{
+"t": "adm9",
+"q": "O prazo prescricional da ação de improbidade administrativa, após a reforma, é de:",
+"o": [
+"5 anos",
+"8 anos",
+"10 anos",
+"3 anos",
+"imprescritível em todos os casos"
+],
+"c": 1,
+"e": "Art. 23 da Lei 8.429/92: 8 anos. (O ressarcimento por ato doloso de improbidade é imprescritível segundo o STF.)"
+},
+{
+"t": "const1",
+"q": "É FUNDAMENTO da República Federativa do Brasil (art. 1º):",
+"o": [
+"erradicar a pobreza",
+"defesa da paz",
+"dignidade da pessoa humana",
+"prevalência dos direitos humanos",
+"garantir o desenvolvimento nacional"
+],
+"c": 2,
+"e": "SO-CI-DI-VA-PLU. Erradicar a pobreza e garantir o desenvolvimento são objetivos (art. 3º); defesa da paz e prevalência dos DH são princípios internacionais (art. 4º)."
+},
+{
+"t": "const1",
+"q": "Os objetivos fundamentais da República estão no art. 3º e se caracterizam por:",
+"o": [
+"iniciarem por verbos de ação",
+"tratarem só de relações internacionais",
+"serem os fundamentos do Estado",
+"listarem os poderes",
+"definirem as competências municipais"
+],
+"c": 0,
+"e": "Construir, garantir, erradicar/reduzir e promover."
+},
+{
+"t": "const2",
+"q": "Segundo a CF, é possível ingressar em uma casa sem consentimento do morador:",
+"o": [
+"a qualquer hora, por ordem do comandante da guarda",
+"durante a noite, por determinação judicial",
+"em caso de flagrante delito, a qualquer hora",
+"somente com mandado, em qualquer situação",
+"nunca"
+],
+"c": 2,
+"e": "Art. 5º, XI: flagrante delito, desastre ou socorro a qualquer hora; por ordem judicial, somente durante o dia."
+},
+{
+"t": "const2",
+"q": "Para realizar reunião pacífica, sem armas, em local aberto ao público, a Constituição exige:",
+"o": [
+"autorização prévia do Prefeito",
+"autorização da Polícia Militar",
+"apenas prévio aviso à autoridade competente",
+"pagamento de taxa",
+"nada, nem aviso"
+],
+"c": 2,
+"e": "Art. 5º, XVI: independe de autorização, exige apenas aviso prévio, e não pode frustrar outra reunião já convocada para o mesmo local."
+},
+{
+"t": "const2",
+"q": "O remédio constitucional para proteger a liberdade de locomoção é:",
+"o": [
+"mandado de segurança",
+"habeas data",
+"habeas corpus",
+"mandado de injunção",
+"ação popular"
+],
+"c": 2,
+"e": "Habeas corpus protege o direito de ir, vir e permanecer."
+},
+{
+"t": "const2",
+"q": "São crimes inafiançáveis e insuscetíveis de graça ou anistia:",
+"o": [
+"racismo e ação de grupos armados",
+"tortura, tráfico de drogas, terrorismo e hediondos",
+"homicídio simples e furto",
+"crimes de trânsito",
+"crimes ambientais"
+],
+"c": 1,
+"e": "Art. 5º, XLIII (3T + H). Racismo e ação de grupos armados são inafiançáveis e IMPRESCRITÍVEIS."
+},
+{
+"t": "const3",
+"q": "A Lei Orgânica do Município é votada em dois turnos, com interstício mínimo de:",
+"o": [
+"5 dias, aprovada por maioria simples",
+"10 dias, aprovada por 2/3 dos membros da Câmara",
+"30 dias, aprovada por 3/5",
+"10 dias, aprovada por maioria absoluta",
+"15 dias, aprovada por 2/3"
+],
+"c": 1,
+"e": "Art. 29 da CF."
+},
+{
+"t": "const3",
+"q": "Compete aos Municípios, segundo o art. 30 da CF:",
+"o": [
+"legislar sobre direito penal",
+"legislar sobre assuntos de interesse local",
+"manter a polícia militar",
+"emitir moeda",
+"legislar sobre trânsito em caráter geral"
+],
+"c": 1,
+"e": "Interesse local é a marca da competência municipal. Direito penal e trânsito são competências privativas da União (art. 22)."
+},
+{
+"t": "const4",
+"q": "Segundo o STF, os servidores que atuam diretamente na área de segurança pública:",
+"o": [
+"podem fazer greve livremente",
+"não podem exercer o direito de greve",
+"só podem fazer greve aos finais de semana",
+"precisam de autorização do Prefeito para greve",
+"podem fazer greve se mantiverem 30% do efetivo"
+],
+"c": 1,
+"e": "STF (Tema 541): vedado o exercício do direito de greve aos que atuam diretamente na segurança pública."
+},
+{
+"t": "const5",
+"q": "Conforme o art. 144, §8º, da Constituição, os Municípios:",
+"o": [
+"devem obrigatoriamente criar guardas municipais",
+"poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações",
+"só podem criar guarda com autorização do Governador",
+"podem criar polícias municipais com funções de polícia judiciária",
+"não têm papel na segurança pública"
+],
+"c": 1,
+"e": "A criação é facultativa ('poderão') e a destinação é a proteção de bens, serviços e instalações, conforme a lei."
+},
+{
+"t": "const5",
+"q": "Segundo o caput do art. 144 da CF, a segurança pública é:",
+"o": [
+"dever exclusivo da Polícia Militar",
+"dever do Estado, direito e responsabilidade de todos",
+"responsabilidade exclusiva da União",
+"dever apenas dos Municípios",
+"atividade privada"
+],
+"c": 1,
+"e": "Texto do caput do art. 144."
+},
+{
+"t": "const5",
+"q": "Não é órgão listado nos incisos do art. 144 da Constituição:",
+"o": [
+"Polícia Rodoviária Federal",
+"Polícias Penais",
+"Corpos de Bombeiros Militares",
+"Polícias Civis",
+"Agência Brasileira de Inteligência"
+],
+"c": 4,
+"e": "A ABIN não está no art. 144. As guardas municipais aparecem no §8º, não nos incisos."
+},
+{
+"t": "const6",
+"q": "Segundo o art. 225, §4º, da CF, são patrimônio nacional, entre outros:",
+"o": [
+"a Mata Atlântica, a Serra do Mar e a Zona Costeira",
+"apenas a Floresta Amazônica",
+"somente os parques estaduais",
+"os rios federais",
+"as cidades históricas tombadas"
+],
+"c": 0,
+"e": "Floresta Amazônica, Mata Atlântica, Serra do Mar, Pantanal e Zona Costeira são patrimônio nacional."
+},
+{
+"t": "const6",
+"q": "As condutas lesivas ao meio ambiente sujeitam os infratores:",
+"o": [
+"apenas a sanções administrativas",
+"pessoas físicas ou jurídicas a sanções penais e administrativas, além de reparar o dano",
+"somente pessoas físicas a sanções penais",
+"apenas à obrigação de reparar",
+"a nenhuma sanção se o dano for pequeno"
+],
+"c": 1,
+"e": "Art. 225, §3º, CF."
+},
+{
+"t": "info1",
+"q": "A memória volátil, cujo conteúdo é perdido quando o computador é desligado, é a:",
+"o": [
+"ROM",
+"SSD",
+"RAM",
+"HD",
+"pendrive"
+],
+"c": 2,
+"e": "RAM é volátil. ROM, HD, SSD e pendrive são não voláteis."
+},
+{
+"t": "info1",
+"q": "É exemplo de periférico de ENTRADA e SAÍDA:",
+"o": [
+"teclado",
+"impressora comum",
+"monitor touchscreen",
+"mouse",
+"microfone"
+],
+"c": 2,
+"e": "Touchscreen exibe imagem (saída) e recebe toque (entrada)."
+},
+{
+"t": "info2",
+"q": "No Windows, o atalho que exclui um arquivo permanentemente, sem enviá-lo à Lixeira, é:",
+"o": [
+"Delete",
+"Ctrl + Delete",
+"Shift + Delete",
+"Alt + F4",
+"Ctrl + Z"
+],
+"c": 2,
+"e": "Shift + Delete exclui definitivamente (com confirmação)."
+},
+{
+"t": "info2",
+"q": "No Windows, a combinação que abre diretamente o Gerenciador de Tarefas é:",
+"o": [
+"Ctrl + Shift + Esc",
+"Win + E",
+"Alt + Tab",
+"Win + D",
+"Ctrl + Alt + T"
+],
+"c": 0,
+"e": "Ctrl + Shift + Esc abre o Gerenciador de Tarefas. Win + E abre o Explorador de Arquivos."
+},
+{
+"t": "info3",
+"q": "No Microsoft Word em português, o atalho Ctrl + N aplica:",
+"o": [
+"novo documento",
+"negrito",
+"numeração",
+"nota de rodapé",
+"itálico"
+],
+"c": 1,
+"e": "No Word pt-BR: Ctrl+N negrito, Ctrl+I itálico, Ctrl+S sublinhado, Ctrl+B salvar, Ctrl+O novo."
+},
+{
+"t": "info4",
+"q": "Em uma planilha, a fórmula =SOMA(A1:A4) soma:",
+"o": [
+"apenas A1 e A4",
+"as células A1, A2, A3 e A4",
+"A1 multiplicado por A4",
+"as colunas A até D",
+"nada, pois a fórmula está errada"
+],
+"c": 1,
+"e": "Dois-pontos indica intervalo (de A1 até A4). Ponto e vírgula (A1;A4) somaria só as duas."
+},
+{
+"t": "info4",
+"q": "Ao copiar a fórmula =B2*$C$1 de D2 para D3, a nova fórmula será:",
+"o": [
+"=B2*$C$1",
+"=B3*$C$2",
+"=B3*$C$1",
+"=C3*$C$1",
+"=B3*C1"
+],
+"c": 2,
+"e": "A referência relativa B2 vira B3; a absoluta $C$1 não muda."
+},
+{
+"t": "info4",
+"q": "O erro #DIV/0! em uma planilha indica:",
+"o": [
+"função escrita incorretamente",
+"referência a célula excluída",
+"divisão por zero",
+"coluna estreita demais",
+"valor não encontrado"
+],
+"c": 2,
+"e": "#NOME? = função errada; #REF! = referência inválida; ### = coluna estreita; #N/D = não encontrado."
+},
+{
+"t": "info5",
+"q": "Ao enviar um e-mail, os destinatários colocados no campo Cco:",
+"o": [
+"são vistos por todos",
+"não são vistos pelos demais destinatários",
+"recebem a mensagem sem anexos",
+"recebem a mensagem depois",
+"não recebem a mensagem"
+],
+"c": 1,
+"e": "Cco = cópia carbono oculta."
+},
+{
+"t": "info5",
+"q": "O protocolo utilizado para o ENVIO de e-mails é o:",
+"o": [
+"POP3",
+"IMAP",
+"SMTP",
+"HTTP",
+"FTP"
+],
+"c": 2,
+"e": "SMTP envia; POP3 e IMAP recebem."
+},
+{
+"t": "info5",
+"q": "Sobre a navegação anônima (privativa), é correto afirmar:",
+"o": [
+"Impede o provedor de internet de saber os sites visitados.",
+"Não salva histórico e cookies no computador após fechar a janela.",
+"Protege contra todos os vírus.",
+"Esconde o endereço IP automaticamente.",
+"Impede o empregador de monitorar a rede."
+],
+"c": 1,
+"e": "Ela só evita registros locais; não esconde a navegação do provedor, da rede ou dos sites."
+},
+{
+"t": "info6",
+"q": "O malware que criptografa os arquivos da vítima e exige pagamento para liberá-los é o:",
+"o": [
+"worm",
+"spyware",
+"ransomware",
+"adware",
+"keylogger"
+],
+"c": 2,
+"e": "Ransomware 'sequestra' dados e cobra resgate."
+},
+{
+"t": "info6",
+"q": "O tipo de malware capaz de se propagar automaticamente pela rede, sem precisar de um arquivo hospedeiro, é o:",
+"o": [
+"vírus",
+"worm",
+"cavalo de Troia",
+"phishing",
+"cookie"
+],
+"c": 1,
+"e": "Worm se replica sozinho; o vírus precisa de hospedeiro e execução."
+},
+{
+"t": "info7",
+"q": "Segundo a LGPD, é considerado dado pessoal SENSÍVEL:",
+"o": [
+"nome completo",
+"endereço residencial",
+"convicção religiosa",
+"número de telefone",
+"e-mail profissional"
+],
+"c": 2,
+"e": "Sensíveis: origem racial/étnica, religião, opinião política, filiação sindical, saúde, vida sexual, genético e biométrico."
+},
+{
+"t": "info7",
+"q": "A LGPD NÃO se aplica ao tratamento de dados realizado exclusivamente para fins de:",
+"o": [
+"marketing",
+"segurança pública e investigação de infrações penais",
+"contratação de empregados",
+"comércio eletrônico",
+"pesquisas de opinião comerciais"
+],
+"c": 1,
+"e": "Art. 4º, III: segurança pública, defesa nacional, segurança do Estado e investigação/repressão penal ficam fora (lei específica)."
+},
+{
+"t": "esp1",
+"q": "Segundo a Lei 13.022/2014, as guardas municipais são instituições de caráter:",
+"o": [
+"militar",
+"civil, uniformizadas e armadas conforme previsto em lei",
+"paramilitar",
+"privado",
+"judiciário"
+],
+"c": 1,
+"e": "Art. 2º: caráter civil, com função de proteção municipal preventiva."
+},
+{
+"t": "esp1",
+"q": "NÃO é princípio mínimo de atuação das guardas municipais (art. 3º da Lei 13.022/2014):",
+"o": [
+"patrulhamento preventivo",
+"uso progressivo da força",
+"preservação da vida",
+"compromisso com a evolução social da comunidade",
+"investigação criminal de homicídios"
+],
+"c": 4,
+"e": "Investigação criminal é polícia judiciária, não atribuição da guarda."
+},
+{
+"t": "esp1",
+"q": "A competência GERAL das guardas municipais (art. 4º) é:",
+"o": [
+"a investigação de crimes",
+"a proteção de bens, serviços, logradouros públicos municipais e instalações do Município",
+"o policiamento de rodovias federais",
+"a custódia de presos",
+"o julgamento de infrações de trânsito"
+],
+"c": 1,
+"e": "Art. 4º, abrangendo bens de uso comum, uso especial e dominiais."
+},
+{
+"t": "esp1",
+"q": "Diante de flagrante delito, compete à guarda municipal (art. 5º, XIV):",
+"o": [
+"lavrar o auto de prisão em flagrante",
+"encaminhar o autor ao delegado de polícia, preservando o local do crime",
+"arbitrar fiança",
+"liberar o preso após identificação",
+"conduzir o autor diretamente ao juiz"
+],
+"c": 1,
+"e": "A guarda encaminha ao delegado e preserva o local; quem lavra o auto é a autoridade policial."
+},
+{
+"t": "esp1",
+"q": "Constitui requisito básico para investidura no cargo de guarda municipal (art. 10):",
+"o": [
+"idade mínima de 21 anos",
+"nível superior completo",
+"idade mínima de 18 anos e nível médio completo",
+"ter servido às Forças Armadas",
+"altura mínima de 1,70 m"
+],
+"c": 2,
+"e": "Requisitos: nacionalidade brasileira, direitos políticos, quitação militar e eleitoral, nível médio, 18 anos, aptidão física/mental/psicológica e idoneidade moral."
+},
+{
+"t": "esp1",
+"q": "O controle EXTERNO das guardas municipais é exercido por:",
+"o": [
+"corregedoria subordinada ao comandante",
+"ouvidoria independente em relação à direção da guarda",
+"Polícia Militar",
+"Polícia Civil",
+"Ministério da Defesa"
+],
+"c": 1,
+"e": "Art. 13: corregedoria = controle interno; ouvidoria independente = controle externo, em qualquer guarda."
+},
+{
+"t": "esp1",
+"q": "Sobre a estrutura das guardas municipais, a Lei 13.022/2014 estabelece que:",
+"o": [
+"devem adotar postos e graduações do Exército",
+"não podem utilizar denominação idêntica à das forças militares",
+"são subordinadas ao Governador",
+"devem seguir o regulamento disciplinar da PM",
+"usam uniforme preferencialmente verde-oliva"
+],
+"c": 1,
+"e": "Art. 19 veda denominação idêntica à militar; art. 14 veda regulamento disciplinar militar; art. 21: preferencialmente azul-marinho; art. 9º: subordinadas ao Prefeito."
+},
+{
+"t": "esp1",
+"q": "Em municípios com população entre 50 mil e 500 mil habitantes, o efetivo da guarda municipal não pode exceder:",
+"o": [
+"0,2% da população",
+"0,3% da população",
+"0,4% da população",
+"0,5% da população",
+"1% da população"
+],
+"c": 1,
+"e": "Art. 7º: 0,4% (até 50 mil); 0,3% (50 mil a 500 mil); 0,2% (acima de 500 mil)."
+},
+{
+"t": "esp1",
+"q": "Segundo a Lei 13.022/2014, os uniformes e equipamentos das guardas municipais devem ser padronizados, preferencialmente, na cor:",
+"o": [
+"preta",
+"cinza",
+"azul-marinho",
+"verde-oliva",
+"caqui"
+],
+"c": 2,
+"e": "Art. 21."
+},
+{
+"t": "esp2",
+"q": "Os direitos humanos de primeira dimensão (geração) estão ligados ao valor:",
+"o": [
+"igualdade",
+"fraternidade",
+"liberdade",
+"solidariedade digital",
+"propriedade coletiva"
+],
+"c": 2,
+"e": "1ª: liberdade (civis e políticos); 2ª: igualdade (sociais); 3ª: fraternidade (difusos)."
+},
+{
+"t": "esp2",
+"q": "O Pacto de San José da Costa Rica, por não ter sido aprovado pelo rito de emenda, possui no Brasil status:",
+"o": [
+"constitucional",
+"supralegal",
+"de lei ordinária",
+"de decreto regulamentar",
+"nenhum, pois não foi ratificado"
+],
+"c": 1,
+"e": "STF (RE 466.343): tratados de DH anteriores à EC 45 ou sem o rito do §3º têm status supralegal."
+},
+{
+"t": "esp2",
+"q": "Segundo a Súmula Vinculante 11, o uso de algemas é lícito:",
+"o": [
+"sempre que houver prisão",
+"apenas por ordem judicial",
+"em caso de resistência, fundado receio de fuga ou perigo à integridade física, justificada a excepcionalidade por escrito",
+"somente para presos condenados",
+"a critério livre do agente"
+],
+"c": 2,
+"e": "Fora dessas hipóteses, há responsabilidade do agente e nulidade da prisão ou do ato."
+},
+{
+"t": "esp2",
+"q": "Segundo a Lei 13.060/2014, NÃO é legítimo o uso de arma de fogo:",
+"o": [
+"em legítima defesa contra agressão armada atual",
+"contra pessoa em fuga que esteja desarmada ou que não represente risco imediato de morte ou lesão",
+"para defender terceiro de agressão letal",
+"em estrito cumprimento do dever legal com risco iminente",
+"em nenhuma hipótese por guarda municipal"
+],
+"c": 1,
+"e": "Art. 2º, parágrafo único, da Lei 13.060/2014."
+},
+{
+"t": "esp2",
+"q": "A característica dos direitos humanos segundo a qual eles não se perdem pelo decurso do tempo é a:",
+"o": [
+"historicidade",
+"imprescritibilidade",
+"inalienabilidade",
+"universalidade",
+"relatividade"
+],
+"c": 1,
+"e": "Imprescritíveis: não se perdem pelo tempo. Inalienáveis: não podem ser transferidos ou vendidos."
+},
+{
+"t": "esp3",
+"q": "São causas excludentes de ilicitude previstas no art. 23 do Código Penal:",
+"o": [
+"menoridade, doença mental e embriaguez",
+"estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito",
+"coação moral irresistível e obediência hierárquica",
+"arrependimento posterior e desistência voluntária",
+"erro de tipo e erro de proibição"
+],
+"c": 1,
+"e": "As do art. 23 excluem a ilicitude. Menoridade, coação irresistível e obediência hierárquica afetam a culpabilidade."
+},
+{
+"t": "esp3",
+"q": "Age em legítima defesa quem:",
+"o": [
+"revida uma agressão já encerrada horas antes",
+"usando moderadamente os meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem",
+"se vinga de ofensa verbal antiga",
+"pratica fato para salvar de perigo atual que não provocou",
+"cumpre ordem não manifestamente ilegal"
+],
+"c": 1,
+"e": "Art. 25 do CP. A alternativa do 'perigo atual que não provocou' descreve estado de necessidade."
+},
+{
+"t": "esp3",
+"q": "Considera-se crime TENTADO quando:",
+"o": [
+"o agente desiste voluntariamente",
+"iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente",
+"o crime é impossível pelo meio usado",
+"o agente apenas planeja o crime",
+"o resultado ocorre por culpa"
+],
+"c": 1,
+"e": "Art. 14, II, do CP."
+},
+{
+"t": "esp4",
+"q": "O funcionário público que EXIGE, para si, vantagem indevida em razão da função comete:",
+"o": [
+"corrupção passiva",
+"concussão",
+"prevaricação",
+"peculato",
+"corrupção ativa"
+],
+"c": 1,
+"e": "Exigir = concussão (art. 316). Solicitar ou receber = corrupção passiva (art. 317)."
+},
+{
+"t": "esp4",
+"q": "O particular que OFERECE dinheiro a um guarda municipal para não ser autuado comete:",
+"o": [
+"corrupção passiva",
+"concussão",
+"corrupção ativa",
+"desacato",
+"tráfico de influência"
+],
+"c": 2,
+"e": "Corrupção ativa (art. 333) é crime do particular."
+},
+{
+"t": "esp4",
+"q": "Deixar de praticar ato de ofício para satisfazer interesse ou sentimento pessoal configura:",
+"o": [
+"prevaricação",
+"condescendência criminosa",
+"peculato culposo",
+"corrupção passiva",
+"desobediência"
+],
+"c": 0,
+"e": "Prevaricação (art. 319)."
+},
+{
+"t": "esp4",
+"q": "Um cidadão que, mediante ameaça, se opõe à execução de ato legal por guarda municipal comete:",
+"o": [
+"desobediência",
+"desacato",
+"resistência",
+"corrupção ativa",
+"exercício arbitrário"
+],
+"c": 2,
+"e": "Resistência (art. 329) exige violência ou ameaça. Sem violência é desobediência (art. 330)."
+},
+{
+"t": "esp4",
+"q": "O guarda que se apropria de um rádio da corporação, de que tem a posse em razão do cargo, comete:",
+"o": [
+"furto simples",
+"peculato",
+"concussão",
+"apropriação indébita comum",
+"estelionato"
+],
+"c": 1,
+"e": "Peculato (art. 312): apropriação de bem de que o funcionário tem a posse em razão do cargo."
+},
+{
+"t": "esp5",
+"q": "Segundo o art. 301 do CPP, em relação à prisão em flagrante:",
+"o": [
+"só a polícia pode prender",
+"qualquer do povo poderá e as autoridades policiais e seus agentes deverão prender quem esteja em flagrante",
+"qualquer do povo deverá prender",
+"somente o juiz pode determinar",
+"apenas o Ministério Público pode prender"
+],
+"c": 1,
+"e": "Flagrante facultativo (qualquer do povo) e obrigatório (autoridades policiais e agentes)."
+},
+{
+"t": "esp5",
+"q": "O agente que é PERSEGUIDO logo após a infração, em situação que faça presumir ser o autor, está em flagrante:",
+"o": [
+"próprio",
+"impróprio",
+"presumido",
+"preparado",
+"diferido"
+],
+"c": 1,
+"e": "Art. 302, III: impróprio (quase-flagrante). Encontrado logo depois com objetos = presumido."
+},
+{
+"t": "esp5",
+"q": "Sobre o flagrante PREPARADO (provocado) pela polícia, a Súmula 145 do STF estabelece que:",
+"o": [
+"é plenamente válido",
+"não há crime quando a preparação torna impossível a sua consumação",
+"é válido apenas em crimes hediondos",
+"equivale ao flagrante esperado",
+"só é válido com mandado judicial"
+],
+"c": 1,
+"e": "Hipótese de crime impossível. O flagrante esperado, em que a polícia apenas aguarda, é válido."
+},
+{
+"t": "esp5",
+"q": "São características do inquérito policial:",
+"o": [
+"judicial, contraditório e obrigatório",
+"administrativo, inquisitivo, sigiloso e dispensável",
+"público, oral e indispensável",
+"presidido pelo juiz",
+"arquivável pelo delegado"
+],
+"c": 1,
+"e": "O delegado não pode mandar arquivar o inquérito (art. 17 do CPP)."
+},
+{
+"t": "esp5",
+"q": "A audiência de custódia deve ocorrer, após a prisão em flagrante, no prazo de até:",
+"o": [
+"12 horas",
+"24 horas",
+"48 horas",
+"72 horas",
+"5 dias"
+],
+"c": 1,
+"e": "Art. 310 do CPP."
+},
+{
+"t": "esp6",
+"q": "Pelo Estatuto do Desarmamento, a idade mínima para adquirir arma de fogo, como regra, é de:",
+"o": [
+"18 anos",
+"21 anos",
+"25 anos",
+"30 anos",
+"35 anos"
+],
+"c": 2,
+"e": "Art. 28 da Lei 10.826/2003, ressalvados os integrantes de órgãos com porte funcional."
+},
+{
+"t": "esp6",
+"q": "Possuir arma de fogo de uso permitido em casa, sem registro, configura o crime de:",
+"o": [
+"porte ilegal de arma de uso permitido",
+"posse irregular de arma de uso permitido",
+"disparo de arma de fogo",
+"omissão de cautela",
+"comércio ilegal"
+],
+"c": 1,
+"e": "Posse (dentro de casa/trabalho) = art. 12. Porte (levar consigo) = art. 14."
+},
+{
+"t": "esp6",
+"q": "Deixar de observar as cautelas necessárias para impedir que menor de 18 anos se apodere de arma de fogo sob sua posse caracteriza:",
+"o": [
+"omissão de cautela",
+"porte ilegal",
+"disparo de arma",
+"tráfico de arma",
+"posse de arma de uso restrito"
+],
+"c": 0,
+"e": "Art. 13 do Estatuto do Desarmamento."
+},
+{
+"t": "esp6",
+"q": "Quanto ao porte de arma pelas guardas municipais, o STF (2021) decidiu que:",
+"o": [
+"só guardas de capitais podem ter porte",
+"as restrições por número de habitantes são inconstitucionais",
+"guardas nunca podem portar arma",
+"o porte depende de autorização do Exército para cada operação",
+"só guardas de cidades com mais de 1 milhão de habitantes"
+],
+"c": 1,
+"e": "ADIs 5538 e 5948 e ADC 38: tratamento igualitário entre as guardas, independentemente da população."
+},
+{
+"t": "esp7",
+"q": "Para configurar crime de abuso de autoridade (Lei 13.869/2019), é necessário que o agente atue:",
+"o": [
+"com culpa, por imprudência",
+"com finalidade específica de prejudicar outrem, beneficiar a si ou a terceiro, ou por capricho ou satisfação pessoal",
+"apenas fora do horário de serviço",
+"sempre com violência física",
+"somente se for policial militar"
+],
+"c": 1,
+"e": "Art. 1º, §1º: dolo específico. Não há modalidade culposa."
+},
+{
+"t": "esp7",
+"q": "Nos crimes de abuso de autoridade, a ação penal é:",
+"o": [
+"privada",
+"pública condicionada à representação",
+"pública incondicionada",
+"pública condicionada à requisição do Ministro da Justiça",
+"administrativa"
+],
+"c": 2,
+"e": "Art. 3º. Admite ação privada subsidiária se o MP ficar inerte."
+},
+{
+"t": "esp7",
+"q": "A perda do cargo como efeito da condenação por abuso de autoridade:",
+"o": [
+"é automática em qualquer caso",
+"depende de reincidência em crime de abuso de autoridade e deve ser declarada motivadamente na sentença",
+"só ocorre por decisão administrativa",
+"não é prevista na lei",
+"aplica-se apenas a juízes"
+],
+"c": 1,
+"e": "Art. 4º, parágrafo único."
+},
+{
+"t": "esp7",
+"q": "Segundo a Lei 13.869/2019, a divergência na interpretação de lei ou na avaliação de fatos e provas:",
+"o": [
+"sempre configura abuso de autoridade",
+"não configura, por si só, abuso de autoridade",
+"configura abuso culposo",
+"gera perda imediata do cargo",
+"é crime hediondo"
+],
+"c": 1,
+"e": "Art. 1º, §2º."
+},
+{
+"t": "esp8",
+"q": "Segundo o STF (RE 658.570), as guardas municipais:",
+"o": [
+"não podem atuar no trânsito",
+"podem exercer fiscalização de trânsito, inclusive aplicando multas, quando houver delegação",
+"só podem orientar pedestres",
+"podem atuar apenas em rodovias federais",
+"podem suspender a CNH diretamente"
+],
+"c": 1,
+"e": "O poder de polícia de trânsito pode ser exercido pelo município, inclusive por sua guarda."
+},
+{
+"t": "esp8",
+"q": "Uma infração de trânsito de natureza GRAVE gera:",
+"o": [
+"3 pontos",
+"4 pontos",
+"5 pontos",
+"7 pontos",
+"10 pontos"
+],
+"c": 2,
+"e": "Leve 3, média 4, grave 5, gravíssima 7."
+},
+{
+"t": "esp8",
+"q": "Onde não houver sinalização, a velocidade máxima permitida em via urbana ARTERIAL é de:",
+"o": [
+"30 km/h",
+"40 km/h",
+"60 km/h",
+"80 km/h",
+"50 km/h"
+],
+"c": 2,
+"e": "Art. 61: trânsito rápido 80, arterial 60, coletora 40, local 30."
+},
+{
+"t": "esp8",
+"q": "Segundo o CTB, as ordens do agente de trânsito:",
+"o": [
+"prevalecem sobre as normas de circulação e os demais sinais",
+"prevalecem apenas sobre placas",
+"nunca prevalecem sobre o semáforo",
+"só valem durante o dia",
+"dependem de confirmação por escrito"
+],
+"c": 0,
+"e": "Art. 89: ordens do agente > sinais de trânsito > demais sinais."
+},
+{
+"t": "esp9",
+"q": "Para o ECA, considera-se adolescente a pessoa entre:",
+"o": [
+"10 e 18 anos",
+"12 e 18 anos",
+"12 e 21 anos",
+"14 e 18 anos",
+"13 e 17 anos"
+],
+"c": 1,
+"e": "Criança: até 12 anos incompletos. Adolescente: 12 a 18 anos."
+},
+{
+"t": "esp9",
+"q": "À criança de 10 anos que pratica ato infracional aplicam-se:",
+"o": [
+"medidas socioeducativas de internação",
+"medidas de proteção",
+"penas do Código Penal",
+"prisão temporária",
+"multa aos pais apenas"
+],
+"c": 1,
+"e": "Art. 105: à criança aplicam-se medidas de proteção do art. 101."
+},
+{
+"t": "esp9",
+"q": "A medida socioeducativa de internação tem prazo máximo de:",
+"o": [
+"1 ano",
+"2 anos",
+"3 anos",
+"5 anos",
+"até os 18 anos"
+],
+"c": 2,
+"e": "Art. 121: máximo de 3 anos, com reavaliação a cada 6 meses e liberação compulsória aos 21."
+},
+{
+"t": "esp9",
+"q": "Segundo o ECA, o adolescente apreendido NÃO pode ser conduzido:",
+"o": [
+"à presença do delegado",
+"em compartimento fechado de veículo policial em condições atentatórias à sua dignidade",
+"acompanhado dos pais",
+"ao Ministério Público",
+"sem algemas"
+],
+"c": 1,
+"e": "Art. 178 do ECA."
+},
+{
+"t": "esp10",
+"q": "Nos crimes ambientais da Lei 9.605/98, a ação penal é:",
+"o": [
+"privada",
+"pública condicionada",
+"pública incondicionada",
+"administrativa",
+"de iniciativa exclusiva do IBAMA"
+],
+"c": 2,
+"e": "Art. 26."
+},
+{
+"t": "esp10",
+"q": "Praticar maus-tratos contra cão ou gato tem pena de:",
+"o": [
+"detenção de 3 meses a 1 ano",
+"reclusão de 2 a 5 anos, multa e proibição da guarda",
+"apenas multa",
+"advertência",
+"reclusão de 8 a 12 anos"
+],
+"c": 1,
+"e": "Art. 32, §1º-A (Lei 14.064/2020)."
+},
+{
+"t": "esp10",
+"q": "Fabricar, vender, transportar ou soltar balões que possam provocar incêndios:",
+"o": [
+"é apenas infração administrativa",
+"é crime ambiental (art. 42 da Lei 9.605/98)",
+"é permitido em festas juninas",
+"é contravenção penal sem pena",
+"só é crime em área federal"
+],
+"c": 1,
+"e": "Art. 42: detenção de 1 a 3 anos ou multa, ou ambas."
+},
+{
+"t": "esp10",
+"q": "Sobre pichação e grafite (art. 65 da Lei 9.605/98), é correto afirmar:",
+"o": [
+"ambos são sempre crime",
+"grafite realizado com autorização do proprietário, para valorizar o patrimônio, não é crime",
+"pichar é permitido em muros públicos",
+"grafite em monumento tombado é permitido",
+"a pichação é só infração de trânsito"
+],
+"c": 1,
+"e": "§2º do art. 65."
+},
+{
+"t": "esp11",
+"q": "Segundo o edital, o curso de formação específica do concurso da GCM de Angra dos Reis tem caráter:",
+"o": [
+"apenas classificatório",
+"eliminatório e classificatório",
+"facultativo",
+"apenas eliminatório",
+"somente para cadastro de reserva"
+],
+"c": 1,
+"e": "O curso de formação, com no mínimo 524 horas, é eliminatório e classificatório."
+},
+{
+"t": "esp11",
+"q": "No TAF do concurso da GCM de Angra dos Reis, o candidato do sexo masculino deve nadar 25 metros em até:",
+"o": [
+"1 minuto",
+"1 min 30 s",
+"2 minutos",
+"2 min 20 s",
+"3 minutos"
+],
+"c": 2,
+"e": "Edital: natação de 25 m — masculino até 2 min; feminino até 2 min 20 s."
+},
+{
+"t": "adm10",
+"q": "Segundo a Lei Municipal 2.872/2012, art. 22, aplica-se aos guardas civis municipais de Angra dos Reis:",
+"o": [
+"a CLT",
+"o Regime Jurídico Único dos servidores municipais (Lei 412/1995)",
+"o Estatuto dos Militares",
+"o regulamento disciplinar da PM",
+"a Lei 8.112/90 dos servidores federais"
+],
+"c": 1,
+"e": "O art. 22 aplica o RJU de Angra (Lei 412/1995): o guarda é servidor estatutário."
+},
+{
+"t": "adm10",
+"q": "A Lei Municipal 412/1995 de Angra dos Reis trata do(a):",
+"o": [
+"Lei Orgânica do Município",
+"criação da Guarda Civil Municipal",
+"Regime Jurídico Único dos servidores públicos municipais",
+"Código de Posturas",
+"Plano Diretor"
+],
+"c": 2,
+"e": "É o Estatuto (Regime Jurídico Único) dos servidores municipais."
+},
+{
+"t": "const7",
+"q": "Legislar sobre direito penal e sobre trânsito e transporte é competência:",
+"o": [
+"comum de todos os entes",
+"privativa da União",
+"exclusiva dos Municípios",
+"concorrente entre União e Estados",
+"dos Estados"
+],
+"c": 1,
+"e": "Art. 22, I e XI, da CF. Por isso a lei municipal não cria crimes."
+},
+{
+"t": "const7",
+"q": "Proteger o meio ambiente e combater a poluição em qualquer de suas formas é competência:",
+"o": [
+"exclusiva da União",
+"privativa dos Estados",
+"comum da União, Estados, DF e Municípios",
+"só do Município",
+"exclusiva do IBAMA"
+],
+"c": 2,
+"e": "Art. 23, VI, da CF (competência comum, administrativa)."
+},
+{
+"t": "const8",
+"q": "Segundo a Constituição, as usinas que operem com reator nuclear:",
+"o": [
+"podem ser instaladas por decreto do Prefeito",
+"devem ter sua localização definida em lei federal, sem o que não poderão ser instaladas",
+"dependem apenas de licença estadual",
+"são proibidas no Brasil",
+"dependem de plebiscito municipal"
+],
+"c": 1,
+"e": "Art. 225, §6º, da CF."
+},
+{
+"t": "const8",
+"q": "Toda atividade nuclear em território nacional somente será admitida:",
+"o": [
+"para fins pacíficos e mediante aprovação do Congresso Nacional",
+"para fins militares, com aprovação do Presidente",
+"mediante autorização do Município",
+"sem qualquer controle",
+"por empresas privadas estrangeiras"
+],
+"c": 0,
+"e": "Art. 21, XXIII, a, da CF."
+},
+{
+"t": "const8",
+"q": "A lei que criou a Autoridade Nacional de Segurança Nuclear (ANSN) é a:",
+"o": [
+"Lei 4.118/1962",
+"Lei 10.308/2001",
+"Lei 12.731/2012",
+"Lei 14.222/2021",
+"Lei 13.022/2014"
+],
+"c": 3,
+"e": "Lei 14.222/2021 cria a ANSN. A 4.118/62 criou a CNEN; a 10.308/01 trata de rejeitos; a 12.731/12 institui o SIPRON."
+},
+{
+"t": "const8",
+"q": "O Sistema de Proteção ao Programa Nuclear Brasileiro (SIPRON) foi instituído pela:",
+"o": [
+"Lei 12.731/2012",
+"Lei 14.514/2022",
+"Lei 7.781/1989",
+"Lei 9.605/1998",
+"Lei 13.675/2018"
+],
+"c": 0,
+"e": "Lei 12.731/2012."
+},
+{
+"t": "const9",
+"q": "Segundo a Lei 13.675/2018 (SUSP), as guardas municipais:",
+"o": [
+"não integram o sistema",
+"são integrantes operacionais do SUSP",
+"são órgão central do SUSP",
+"integram apenas a defesa civil",
+"subordinam-se à Polícia Militar"
+],
+"c": 1,
+"e": "Art. 9º da Lei 13.675/2018."
+},
+{
+"t": "esp11",
+"q": "A Lei Municipal 2.872/2012 criou na GCMAR quantos cargos efetivos de Guarda Civil Municipal?",
+"o": [
+"200",
+"250",
+"300",
+"400",
+"450"
+],
+"c": 3,
+"e": "Art. 3º: 400 cargos. (O concurso de 2026 oferece 200 vagas + 250 de cadastro de reserva.)"
+},
+{
+"t": "esp11",
+"q": "Durante o Curso de Formação, a Lei 2.872/2012 prevê ao candidato:",
+"o": [
+"salário integral do cargo",
+"bolsa-auxílio de 70% do vencimento inicial, sem vínculo empregatício",
+"bolsa de 50% do vencimento",
+"nenhuma remuneração",
+"ajuda de custo de um salário mínimo"
+],
+"c": 1,
+"e": "Art. 9º da Lei 2.872/2012."
+},
+{
+"t": "esp11",
+"q": "Pela Lei 2.872/2012, o Regimento Interno da GCMAR é instituído por:",
+"o": [
+"lei complementar, em 1 ano",
+"decreto, em até 180 dias",
+"portaria do comandante, em 30 dias",
+"resolução da Câmara",
+"emenda à Lei Orgânica"
+],
+"c": 1,
+"e": "Art. 6º."
+},
+{
+"t": "esp11",
+"q": "Segundo a Lei 2.872/2012, o uso de guardas municipais na segurança pessoal de autoridades:",
+"o": [
+"é livre",
+"é vedado, salvo autorização expressa do Chefe do Poder Executivo",
+"depende de ordem judicial",
+"é obrigatório para o Prefeito",
+"é permitido só com arma"
+],
+"c": 1,
+"e": "Art. 21."
+},
+{
+"t": "esp11",
+"q": "A altura mínima exigida pela Lei 2.872/2012 para investidura no cargo é de:",
+"o": [
+"1,60 m para homens e mulheres",
+"1,65 m para homens e 1,60 m para mulheres",
+"1,70 m para homens e 1,65 m para mulheres",
+"1,62 m para todos",
+"não há exigência"
+],
+"c": 1,
+"e": "Art. 7º, VIII."
+},
+{
+"t": "esp12",
+"q": "Segundo o Decreto 12.341/2024, estão entre os princípios gerais do uso da força em segurança pública:",
+"o": [
+"legalidade, precaução e necessidade",
+"hierarquia, disciplina e obediência",
+"sigilo, celeridade e oralidade",
+"publicidade, eficiência e economia",
+"territorialidade e anterioridade"
+],
+"c": 0,
+"e": "Art. 2º do Decreto 12.341/2024 começa por legalidade, precaução e necessidade."
+},
+{
+"t": "esp12",
+"q": "O Decreto 12.341/2024 regulamenta a:",
+"o": [
+"Lei 13.022/2014",
+"Lei 13.060/2014",
+"Lei 10.826/2003",
+"Lei 13.869/2019",
+"Lei 9.099/1995"
+],
+"c": 1,
+"e": "Regulamenta a Lei 13.060/2014 (uso de instrumentos de menor potencial ofensivo)."
+},
+{
+"t": "esp13",
+"q": "Segundo a Convenção da ONU contra a Tortura, a ordem de um superior hierárquico:",
+"o": [
+"justifica a tortura em casos graves",
+"não pode ser invocada como justificação da tortura",
+"exclui a culpa do agente",
+"só justifica em tempo de guerra",
+"é causa de diminuição de pena obrigatória"
+],
+"c": 1,
+"e": "Nenhuma ordem superior ou circunstância excepcional justifica a tortura."
+},
+{
+"t": "esp13",
+"q": "Na Lei 9.455/97, quem se omite diante da tortura, quando tinha o dever de evitá-la ou apurá-la:",
+"o": [
+"não comete crime",
+"responde com detenção de 1 a 4 anos",
+"responde só administrativamente",
+"tem a mesma pena do torturador",
+"comete apenas prevaricação"
+],
+"c": 1,
+"e": "Art. 1º, §2º, da Lei 9.455/97."
+},
+{
+"t": "esp13",
+"q": "O Código de Conduta da ONU para Funcionários Responsáveis pela Aplicação da Lei (1979) estabelece que a força deve ser usada:",
+"o": [
+"sempre que houver desobediência",
+"somente quando estritamente necessária e na medida exigida para o cumprimento do dever",
+"livremente em áreas de risco",
+"só com autorização judicial",
+"apenas contra adultos"
+],
+"c": 1,
+"e": "Art. 3º do Código de Conduta."
+},
+{
+"t": "esp13",
+"q": "As Regras de Bangkok tratam do(a):",
+"o": [
+"uso de armas de fogo por policiais",
+"tratamento de mulheres presas e medidas não privativas de liberdade para mulheres infratoras",
+"combate ao tráfico internacional",
+"direitos de refugiados",
+"trabalho infantil"
+],
+"c": 1,
+"e": "Regras das Nações Unidas de 2010."
+},
+{
+"t": "esp14",
+"q": "São formas de violência doméstica e familiar contra a mulher previstas no art. 7º da Lei Maria da Penha:",
+"o": [
+"física, psicológica, sexual, patrimonial e moral",
+"física e sexual, apenas",
+"física, verbal e digital, apenas",
+"somente as que deixam marcas",
+"patrimonial e econômica, apenas"
+],
+"c": 0,
+"e": "Art. 7º da Lei 11.340/2006."
+},
+{
+"t": "esp14",
+"q": "Aos crimes praticados com violência doméstica e familiar contra a mulher:",
+"o": [
+"aplica-se a Lei 9.099/95, com transação penal",
+"não se aplica a Lei 9.099/95",
+"aplica-se só a composição civil",
+"a ação é sempre privada",
+"cabe apenas multa"
+],
+"c": 1,
+"e": "Art. 41 da Lei 11.340/2006."
+},
+{
+"t": "esp14",
+"q": "Segundo o STF (ADPF 976), em relação às pessoas em situação de rua, é vedado:",
+"o": [
+"oferecer abrigo",
+"o recolhimento forçado de bens e pertences e a remoção compulsória",
+"o cadastro em programas sociais",
+"a abordagem social",
+"a oferta de alimentação"
+],
+"c": 1,
+"e": "O STF proibiu o recolhimento forçado de bens e a remoção/transporte compulsório."
+},
+{
+"t": "esp14",
+"q": "Após a Lei 14.532/2023, a injúria racial:",
+"o": [
+"deixou de ser crime",
+"foi incluída na Lei 7.716/89, equiparada ao racismo",
+"passou a ser contravenção",
+"depende de queixa da vítima",
+"prescreve em 2 anos"
+],
+"c": 1,
+"e": "Art. 2º-A da Lei 7.716/89."
+},
+{
+"t": "esp15",
+"q": "Consideram-se infrações de menor potencial ofensivo, segundo a Lei 9.099/95:",
+"o": [
+"crimes com pena mínima de até 2 anos",
+"contravenções penais e crimes com pena máxima não superior a 2 anos",
+"apenas contravenções penais",
+"crimes com pena máxima de até 4 anos",
+"crimes sem violência, qualquer que seja a pena"
+],
+"c": 1,
+"e": "Art. 61 da Lei 9.099/95."
+},
+{
+"t": "esp15",
+"q": "Nas infrações de menor potencial ofensivo, se o autor assumir o compromisso de comparecer ao Juizado:",
+"o": [
+"será preso em flagrante normalmente",
+"não se imporá prisão em flagrante nem se exigirá fiança",
+"pagará fiança obrigatória",
+"ficará preso até a audiência",
+"será conduzido ao presídio"
+],
+"c": 1,
+"e": "Art. 69, parágrafo único, da Lei 9.099/95."
+},
+{
+"t": "esp15",
+"q": "A suspensão condicional do processo (art. 89 da Lei 9.099/95) cabe nos crimes com:",
+"o": [
+"pena máxima de até 2 anos",
+"pena mínima igual ou inferior a 1 ano",
+"pena mínima de até 4 anos",
+"qualquer pena, se o réu confessar",
+"violência doméstica"
+],
+"c": 1,
+"e": "Art. 89: pena mínima ≤ 1 ano; período de prova de 2 a 4 anos."
+},
+{
+"t": "esp16",
+"q": "Quem destrói um banco de praça pública municipal comete:",
+"o": [
+"furto",
+"dano qualificado",
+"roubo",
+"apropriação indébita",
+"receptação"
+],
+"c": 1,
+"e": "Dano contra patrimônio do Município é qualificado (art. 163, parágrafo único, III, CP)."
+},
+{
+"t": "esp16",
+"q": "Subtrair um celular mediante grave ameaça configura:",
+"o": [
+"furto",
+"roubo",
+"extorsão",
+"estelionato",
+"receptação"
+],
+"c": 1,
+"e": "Violência ou grave ameaça na subtração = roubo (art. 157)."
+},
+{
+"t": "esp16",
+"q": "Adquirir, em proveito próprio, coisa que sabe ser produto de crime configura:",
+"o": [
+"receptação",
+"furto",
+"favorecimento real",
+"apropriação indébita",
+"estelionato"
+],
+"c": 0,
+"e": "Art. 180 do CP."
+},
+{
+"t": "esp17",
+"q": "Pela Resolução CONTRAN 996/2023, o ciclomotor tem velocidade máxima de fabricação de:",
+"o": [
+"32 km/h",
+"40 km/h",
+"50 km/h",
+"60 km/h",
+"25 km/h"
+],
+"c": 2,
+"e": "Ciclomotor: até 50 cm³ ou 4 kW, máximo de 50 km/h."
+},
+{
+"t": "esp17",
+"q": "Segundo a Resolução CONTRAN 996/2023, a bicicleta elétrica:",
+"o": [
+"exige placa e CNH categoria A",
+"não possui acelerador, tem potência de até 1.000 W e assistência até 32 km/h",
+"pode chegar a 50 km/h",
+"é equiparada a motocicleta",
+"exige ACC"
+],
+"c": 1,
+"e": "Sem acelerador, até 1.000 W e 32 km/h: não exige habilitação nem placa."
+},
+{
+"t": "esp17",
+"q": "Para conduzir ciclomotor em via pública é exigido:",
+"o": [
+"nada, pois é equiparado a bicicleta",
+"ACC ou CNH categoria A, além de registro e emplacamento",
+"apenas capacete",
+"CNH categoria B",
+"autorização do Município"
+],
+"c": 1,
+"e": "Ciclomotor exige habilitação (ACC ou A), registro e licenciamento."
+},
+{
+"t": "info7",
+"q": "É princípio do tratamento de dados pessoais previsto no art. 6º da LGPD:",
+"o": [
+"publicidade irrestrita",
+"necessidade (limitação ao mínimo necessário)",
+"perpetuidade",
+"exclusividade",
+"onerosidade"
+],
+"c": 1,
+"e": "Art. 6º, III: necessidade."
+},
+{
+"t": "esp5",
+"q": "Segundo o CPP, a cadeia de custódia tem início:",
+"o": [
+"com a denúncia do MP",
+"com a preservação do local de crime ou com procedimentos policiais ou periciais nos quais seja detectada a existência de vestígio",
+"com a sentença",
+"com o laudo pericial final",
+"com o interrogatório"
+],
+"c": 1,
+"e": "Art. 158-A, §1º, do CPP."
+},
+{
+"t": "esp5",
+"q": "Segundo o Decreto 8.858/2016, é vedado o emprego de algemas em mulheres presas:",
+"o": [
+"em qualquer situação",
+"durante o trabalho de parto, no trajeto para o hospital e após o parto, enquanto hospitalizadas",
+"apenas em audiências",
+"somente se forem primárias",
+"quando condenadas"
+],
+"c": 1,
+"e": "Art. 3º do Decreto 8.858/2016."
+},
+{
+"t": "adm8",
+"q": "Segundo o Código Civil, os bens públicos dominicais:",
+"o": [
+"nunca podem ser alienados",
+"podem ser alienados, observadas as exigências da lei",
+"podem ser usucapidos",
+"são os de uso comum do povo",
+"pertencem a particulares"
+],
+"c": 1,
+"e": "Art. 101 do Código Civil."
+}
+]
+}
