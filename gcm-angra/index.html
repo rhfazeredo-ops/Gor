@@ -151,6 +151,7 @@ td.n,th.n{text-align:right;white-space:nowrap}
 .pega li,.resumo li{margin:7px 0}
 .resumo{border-top:2px dashed var(--line);margin-top:22px}
 .fimaula{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding-top:14px;border-top:1px solid var(--line)}
+@media print{header,nav.tabs,#estLista,.fimaula,.voltar,#v-simulados{display:none!important}#v-estudo,#estAula{display:block!important}body{background:#fff;color:#000}.card{border:0;box-shadow:none}.apostila p{font-size:12pt}}
 .voltar{background:none;border:0;color:var(--sea);font-weight:600;padding:8px 0;min-height:44px}
 </style>
 <section class="view" id="v-estudo">
@@ -359,7 +360,7 @@ function abrirAula(id){
  h+=a.texto.map(sec=>'<h3>'+esc(sec[0])+'</h3>'+sec.slice(1).map(p=>'<p>'+esc(p)+'</p>').join('')).join('');
  h+='<div class="pega"><h3>Pegadinhas e dicas de prova</h3><ul>'+a.dicas.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>';
  h+='<div class="resumo"><h3>Resumo para revisar</h3>'+a.temas.map(t=>'<p style="margin-bottom:0"><b>'+esc(TOP[t].t)+'</b></p><ul>'+TOP[t].r.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>').join('')+'</div>';
- h+='<div class="fimaula"><button class="btn acc" data-simaula="'+esc(a.id)+'">Fazer o simulado da aula ('+Math.min(15,nq)+' questões)</button><button class="btn '+(feita?'alt':'sea')+'" data-feita="'+esc(a.id)+'">'+(feita?'Aula concluída ✓ (desmarcar)':'Marcar aula como concluída')+'</button>'+(prox?'<button class="btn alt" data-aula="'+esc(prox.id)+'">Próxima: Aula '+prox.n+' →</button>':'')+'</div>';
+ h+='<div class="fimaula"><button class="btn acc" data-simaula="'+esc(a.id)+'">Fazer o simulado da aula ('+Math.min(15,nq)+' questões)</button><button class="btn '+(feita?'alt':'sea')+'" data-feita="'+esc(a.id)+'">'+(feita?'Aula concluída ✓ (desmarcar)':'Marcar aula como concluída')+'</button>'+'<button class="btn alt" id="aPrint">Salvar em PDF / imprimir</button>'+(prox?'<button class="btn alt" data-aula="'+esc(prox.id)+'">Próxima: Aula '+prox.n+' →</button>':'')+'</div>';
  $('#estAula').innerHTML=h;$('#estLista').hidden=true;$('#estAula').hidden=false;
  window.scrollTo({top:document.querySelector('nav.tabs').offsetTop});
 }
@@ -518,6 +519,7 @@ document.addEventListener('click',e=>{
  if(ds.feita){setDone(ds.feita,!S.aulas[ds.feita]);return}
  if(ds.simaula){const a=M.aulas.find(x=>x.id===ds.simaula);start(take(qDaAula(a),15),DISC[a.d].nome+' · Aula '+a.n,true,false);return}
  if(b.id==='aVoltar'){fecharAula();return}
+ if(b.id==='aPrint'){try{window.print()}catch(e){}return}
  
  if(ds.m){mode(ds.m);return}
  if(ds.gera){if(ds.gera==='ia')provaIA();else start(provaBanco(),'Prova completa',$('#optNaHora').checked,true);return}
